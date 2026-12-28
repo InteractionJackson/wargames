@@ -1,0 +1,25 @@
+{
+  "name": "Infernus Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Tacticus", "Infernus Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Infernus Squad", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Infernus Sergeant", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Pyreblaster", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Driven from Cover", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/20b3-f504-9c79-bc74/infernus-squad"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Thunderhawk Gunship",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Titanic", "Fly", "Transport", "Imperium", "Thunderhawk Gunship"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Thunderhawk Gunship", "M": "14\"", "T": "12", "SV": "2+", "W": "30", "LD": "6+", "OC": "0", "invuln": null, "base": "Unique"}
+  ],
+  "ranged": [
+    {"name": "Hellstrike missile battery", "range": "72\"", "A": "4", "BS": "3+", "S": "8", "AP": "-2", "D": "3", "keywords": ["ANTI-FLY 4+"]},
+    {"name": "Lascannon", "range": "48\"", "A": "1", "BS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": []},
+    {"name": "Thunderhawk heavy cannon", "range": "48\"", "A": "10", "BS": "3+", "S": "10", "AP": "-2", "D": "3", "keywords": ["BLAST 2"]},
+    {"name": "Turbo-laser destructor", "range": "96\"", "A": "3", "BS": "3+", "S": "20", "AP": "-4", "D": "D6+6", "keywords": ["BLAST 2"]},
+    {"name": "Twin heavy bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured hull", "range": "Melee", "A": "6", "WS": "4+", "S": "8", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Hover", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Aerial Assault", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Thunderhawk Cluster Bombs", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/374a-c2f0-2a2c-4d63/thunderhawk-gunship"
+}

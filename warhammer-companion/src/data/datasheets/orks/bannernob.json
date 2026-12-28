@@ -1,0 +1,23 @@
+{
+  "name": "Bannernob",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Bannernob", "Support"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Bannernob", "M": "6\"", "T": "5", "SV": "4+", "W": "4", "LD": "7+", "OC": "3", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]}
+  ],
+  "melee": [
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Support"],
+  "abilities": [
+    {"name": "Waaagh! Banner", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a640-2d2e-e97d-4e47/bannernob"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Lieutenant with Combi-weapon",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Lieutenant with Combi-weapon", "Phobos", "Lieutenant", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Lieutenant with Combi-weapon", "M": "8\"", "T": "4", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Combi-weapon - Bolter", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Combi-weapon - Flamer", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "BLAST 1", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Paired Combat Blades", "range": "Melee", "A": "6", "WS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["SUSTAINED HITS 1"]}
+  ],
+  "coreAbilities": ["Feel No Pain 5+", "Infiltrators", "Lone Operative", "Stealth", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Priority Target Identified", "summary": ""},
+    {"name": "Evade and Survive", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/ec05-3b74-7fd8-343/lieutenant-with-combi-weapon"
+}

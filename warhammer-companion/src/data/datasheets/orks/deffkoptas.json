@@ -1,0 +1,28 @@
+{
+  "name": "Deffkoptas",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Fly", "Deffkoptas", "Speed Freeks", "Mounted", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Deffkoptas", "M": "12\"", "T": "6", "SV": "4+", "W": "4", "LD": "7+", "OC": "2", "invuln": "6+", "base": "75x42mm"}
+  ],
+  "ranged": [
+    {"name": "Kustom Mega-blasta", "range": "24\"", "A": "3", "BS": "5+", "S": "9", "AP": "-2", "D": "3", "keywords": ["HAZARDOUS", "LETHAL HITS"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": ["LETHAL HITS"]},
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"]}
+  ],
+  "melee": [
+    {"name": "Choppa", "range": "Melee", "A": "3", "WS": "4+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Spinnin’ Blades", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLEAVE 1", "HAZARDOUS"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Waaagh!"],
+  "abilities": [
+    {"name": "Aerial Manoover", "summary": ""},
+    {"name": "Deff from Above", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a1db-c39f-ce22-5ec3/deffkoptas"
+}

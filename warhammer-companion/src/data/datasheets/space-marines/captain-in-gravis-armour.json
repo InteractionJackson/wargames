@@ -1,0 +1,29 @@
+{
+  "name": "Captain in Gravis Armour",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Captain", "Imperium", "Gravis", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Captain in Gravis Armour", "M": "5\"", "T": "6", "SV": "3+", "W": "6", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Boltstorm Gauntlet", "range": "12\"", "A": "3", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Master-crafted Heavy Bolt Rifle", "range": "30\"", "A": "2", "BS": "2+", "S": "6", "AP": "-1", "D": "3", "keywords": ["ASSAULT", "HEAVY", "RAPID FIRE 1"]}
+  ],
+  "melee": [
+    {"name": "Boltstorm Gauntlet", "range": "Melee", "A": "5", "WS": "2+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Relic Blade", "range": "Melee", "A": "2", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Relic Chainsword", "range": "Melee", "A": "3", "WS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Relic Fist", "range": "Melee", "A": "1", "WS": "2+", "S": "8", "AP": "-2", "D": "2", "keywords": ["EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Refuse to Yield", "summary": ""},
+    {"name": "Strategic Acumen", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/152d-fdb1-dfcd-2251/captain-in-gravis-armour"
+}

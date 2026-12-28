@@ -1,0 +1,25 @@
+{
+  "name": "Rhino",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Dedicated Transport",
+  "keywords": ["Imperium", "Smoke", "Dedicated Transport", "Transport", "Vehicle", "Rhino", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Rhino", "M": "12\"", "T": "9", "SV": "3+", "W": "10", "LD": "6+", "OC": "2", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Hunter-killer missile", "range": "48\"", "A": "1", "BS": "2+", "S": "14", "AP": "-3", "D": "D3+3", "keywords": ["ONE SHOT"]},
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Armoured Tracks", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Firing Deck ?", "Deadly Demise ?", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Veiling Smoke", "summary": ""},
+    {"name": "Transport", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/efc9-2aff-c5b-6790/rhino"
+}

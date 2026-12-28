@@ -1,0 +1,27 @@
+{
+  "name": "Mozrog Skragbad",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Beast Snagga", "Mozrog Skragbad", "Monster"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Mozrog Skragbad", "M": "10\"", "T": "9", "SV": "3+", "W": "10", "LD": "6+", "OC": "3", "invuln": "4+", "base": "80mm"}
+  ],
+  "ranged": [
+    {"name": "Thump Gun", "range": "18\"", "A": "3", "BS": "5+", "S": "6", "AP": "0", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]}
+  ],
+  "melee": [
+    {"name": "Big Chompa’s Jaws", "range": "Melee", "A": "3", "WS": "3+", "S": "7", "AP": "-2", "D": "4", "keywords": ["ANTI-MONSTER/VEHICLE 3+", "EXTRA ATTACKS"]},
+    {"name": "Gutrippa - Hunter (Hunter: MONSTER/VEHICLE)", "range": "Melee", "A": "6", "WS": "2+", "S": "12", "AP": "-2", "D": "D6+1", "keywords": ["LETHAL HITS"]},
+    {"name": "Gutrippa - Standard", "range": "Melee", "A": "6", "WS": "2+", "S": "9", "AP": "-2", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Feel No Pain 5+", "Waaagh!"],
+  "abilities": [
+    {"name": "Beast Snagga Following", "summary": ""},
+    {"name": "One Last Kill", "summary": ""},
+    {"name": "Da Bigger Dey Iz…", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5900-ac22-4595-69be/mozrog-skragbad"
+}

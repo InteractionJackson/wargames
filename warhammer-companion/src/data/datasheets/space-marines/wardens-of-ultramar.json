@@ -1,0 +1,37 @@
+{
+  "name": "Wardens of Ultramar",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Infantry", "Epic Hero", "Imperium", "Tacticus", "Wardens of Ultramar", "Support", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes", "Ultramarines"],
+  "models": [
+    {"name": "Aemelia Minervas", "M": "6\"", "T": "3", "SV": "4+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Ancient Gadriel", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "2", "invuln": null, "base": "40mm"},
+    {"name": "Dainal Kornelius", "M": "6\"", "T": "3", "SV": "4+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Gaius Silva", "M": "6\"", "T": "3", "SV": "4+", "W": "3", "LD": "6+", "OC": "1", "invuln": "5+", "base": "40mm"},
+    {"name": "Lucia Vestha", "M": "6\"", "T": "3", "SV": "4+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Veteran Sergeant Metaurus", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Archeotech Laspistol", "range": "12\"", "A": "1", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Astropathic Blast", "range": "12\"", "A": "3", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "PSYCHIC"]},
+    {"name": "Bolt Rifle - Focused Fire", "range": "24\"", "A": "1", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 1"]},
+    {"name": "Bolt Rifle - Saturation", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []},
+    {"name": "Force Stave", "range": "Melee", "A": "1", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": ["PSYCHIC"]},
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "5", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power Weapon", "range": "Melee", "A": "4", "WS": "2+", "S": "4", "AP": "-2", "D": "1", "keywords": []},
+    {"name": "Ultramarian Combat Weapons", "range": "Melee", "A": "4", "WS": "3+", "S": "4", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Support"],
+  "abilities": [
+    {"name": "Raise the Banner", "summary": ""},
+    {"name": "Strategium Command", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/67b4-7b11-a48e-1791/wardens-of-ultramar"
+}

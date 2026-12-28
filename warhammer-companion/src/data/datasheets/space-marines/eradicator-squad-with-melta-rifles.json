@@ -1,0 +1,28 @@
+{
+  "name": "Eradicator Squad with Melta Rifles",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Gravis", "Eradicator Squad with Melta Rifles", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Eradicator Squad", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "~40mm"},
+    {"name": "Eradicator Sergeant", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "~40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Melta Rifle", "range": "18\"", "A": "1", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 2"]},
+    {"name": "Melta Rifle HUNTER:Monster/Vehicle", "range": "18\"", "A": "1", "BS": "2+", "S": "12", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 2"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Multi-melta HUNTER:Monster/Vehicle", "range": "18\"", "A": "2", "BS": "2+", "S": "12", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Total Obliteration", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/1b37-d674-f2ef-6d3b/eradicator-squad-with-melta-rifles"
+}

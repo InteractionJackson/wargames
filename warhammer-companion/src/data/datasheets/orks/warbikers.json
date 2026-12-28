@@ -1,0 +1,27 @@
+{
+  "name": "Warbikers",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Mounted", "Warbikers", "Speed Freeks", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Biker Nob", "M": "12\"", "T": "6", "SV": "4+", "W": "4", "LD": "7+", "OC": "2", "invuln": "6+", "base": "75x42mm"},
+    {"name": "Warbiker", "M": "12\"", "T": "6", "SV": "4+", "W": "3", "LD": "7+", "OC": "2", "invuln": "6+", "base": "75x42mm"}
+  ],
+  "ranged": [
+    {"name": "Dual Dakkagun", "range": "18\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Dual Kombi-rokkit - Busta Rokkit", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": ["ASSAULT"]},
+    {"name": "Dual Kombi-rokkit - Dakkagun", "range": "18\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE"]}
+  ],
+  "melee": [
+    {"name": "Choppa", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "High-speed Carnage", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a187-8fd-2a3f-684b/warbikers"
+}

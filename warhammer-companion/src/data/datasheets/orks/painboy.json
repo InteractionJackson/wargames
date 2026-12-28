@@ -1,0 +1,23 @@
+{
+  "name": "Painboy",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Infantry", "Character", "Painboy", "Support"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Painboy", "M": "6\"", "T": "5", "SV": "5+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [],
+  "melee": [
+    {"name": "Dok's Toolz", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "’Urty syringe", "range": "Melee", "A": "1", "WS": "3+", "S": "2", "AP": "0", "D": "D6", "keywords": ["ANTI-INFANTRY 4+", "DEVASTATING WOUNDS: INFANTRY", "EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Waaagh!", "Support"],
+  "abilities": [
+    {"name": "Crude Surgery", "summary": ""},
+    {"name": "Catch Dat Red Bit (Once per battle, per unit)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5177-1de8-ebd5-e09d/painboy"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Lieutenant",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Tacticus", "Lieutenant", "Support", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Lieutenant", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Master-crafted bolter", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": []},
+    {"name": "Neo-volkite Pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "0", "D": "2", "keywords": ["DEVASTATING WOUNDS", "PISTOL"]},
+    {"name": "Plasma pistol (Standard)", "range": "12\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Supercharge)", "range": "12\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "5", "WS": "2+", "S": "5", "AP": "0", "D": "1", "keywords": []},
+    {"name": "Master-crafted Power Weapon", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": [], "usedBy": ["Lieutenant"]},
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "5", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": [], "usedBy": ["Lieutenant"]},
+    {"name": "Power fist", "range": "Melee", "A": "4", "WS": "2+", "S": "8", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Support", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Demi-company Commander", "summary": ""},
+    {"name": "Tactical Precision", "summary": ""},
+    {"name": "Storm Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/9770-3a56-619e-f390/lieutenant"
+}

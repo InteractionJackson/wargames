@@ -1,0 +1,28 @@
+{
+  "name": "Hellblaster Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Hellblaster Squad", "Tacticus", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Hellblaster Squad", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Hellblaster Sergeant", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma Incinerator - Standard", "range": "24\"", "A": "2", "BS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Plasma Incinerator - Supercharge", "range": "24\"", "A": "2", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["ASSAULT", "HAZARDOUS", "RAPID FIRE 1"]},
+    {"name": "Plasma pistol (Standard)", "range": "12\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Supercharge)", "range": "12\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Rites of Thermal Appeasement", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/4c8-e877-566b-a1ee/hellblaster-squad"
+}

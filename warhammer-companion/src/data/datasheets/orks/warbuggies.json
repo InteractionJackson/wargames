@@ -1,0 +1,27 @@
+{
+  "name": "Warbuggies",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Speed Freeks", "Warbuggies", "Vehicle", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Warbuggies", "M": "12\"", "T": "7", "SV": "4+", "W": "9", "LD": "7+", "OC": "3", "invuln": "6+", "base": "150mm"}
+  ],
+  "ranged": [
+    {"name": "Extra Dakka", "range": "12\"", "A": "4", "BS": "5+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE", "SUSTAINED HITS 1"]},
+    {"name": "Mek Speshul - Aimed", "range": "24\"", "A": "14", "BS": "4+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE", "SUSTAINED HITS 1"]},
+    {"name": "Mek Speshul - Point Blank", "range": "6\"", "A": "2D6+2", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "TORRENT"]},
+    {"name": "Rivet Kannon - Aimed", "range": "24\"", "A": "6", "BS": "4+", "S": "7", "AP": "-2", "D": "2", "keywords": ["ANTI-INFANTRY 4+", "ASSAULT", "DEVASTATING WOUNDS: INFANTRY"]},
+    {"name": "Rivet Kannon - Point Blank", "range": "6\"", "A": "D3+1", "BS": "-", "S": "7", "AP": "-2", "D": "2", "keywords": ["ANTI-INFANTRY 4+", "ASSAULT", "DEVASTATING WOUNDS: INFANTRY", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Spiked Ram", "range": "Melee", "A": "4", "WS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Drive-by Skorchin'", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/59f4-c2c8-1623-bf18/warbuggies"
+}

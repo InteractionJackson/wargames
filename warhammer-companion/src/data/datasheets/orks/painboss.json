@@ -1,0 +1,23 @@
+{
+  "name": "Painboss",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Beast Snagga", "Painboss", "Support"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Painboss", "M": "6\"", "T": "5", "SV": "4+", "W": "4", "LD": "7+", "OC": "1", "invuln": "6+", "base": "40mm"}
+  ],
+  "ranged": [],
+  "melee": [
+    {"name": "Beast Snagga Klaw", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]}
+  ],
+  "coreAbilities": ["Waaagh!", "Support"],
+  "abilities": [
+    {"name": "Push Dat Bit Back In (Once per battle, per unit)", "summary": ""},
+    {"name": "Runnin' wiv da Herd", "summary": ""},
+    {"name": "Hardy Bioniks", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a917-fc12-41a-8cb1/painboss"
+}

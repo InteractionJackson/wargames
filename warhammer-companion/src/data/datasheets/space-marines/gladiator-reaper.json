@@ -1,0 +1,24 @@
+{
+  "name": "Gladiator Reaper",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Smoke", "Imperium", "Vehicle", "Gladiator Reaper", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Gladiator Reaper", "M": "10\"", "T": "10", "SV": "3+", "W": "12", "LD": "6+", "OC": "3", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Defensive Array", "range": "24\"", "A": "12", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 12"]},
+    {"name": "Twin Heavy Onslaught Gatling Cannon", "range": "24\"", "A": "12", "BS": "3+", "S": "6", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE", "SUSTAINED HITS 2: non-MONSTER/VEHICLES", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Reaping Tally", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/67b0-bbc-b17-24f4/gladiator-reaper"
+}

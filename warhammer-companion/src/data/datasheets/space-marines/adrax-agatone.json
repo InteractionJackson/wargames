@@ -1,0 +1,24 @@
+{
+  "name": "Adrax Agatone",
+  "faction": "space-marines",
+  "chapter": "Salamanders",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Infantry", "Captain", "Adrax Agatone", "Imperium", "Tacticus", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes", "Salamanders"],
+  "models": [
+    {"name": "Adrax Agatone", "M": "6\"", "T": "5", "SV": "2+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Drakkis", "range": "12\"", "A": "D6+3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Malleus Noctum", "range": "Melee", "A": "5", "WS": "2+", "S": "10", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Leader", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Unto the Anvil", "summary": ""},
+    {"name": "Lord of the Pyroclasts", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---salamanders/287a-5c60-5a7e-80a8/adrax-agatone"
+}

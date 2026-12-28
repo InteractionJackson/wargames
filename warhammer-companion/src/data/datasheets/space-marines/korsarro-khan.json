@@ -1,0 +1,25 @@
+{
+  "name": "Kor'sarro Khan",
+  "faction": "space-marines",
+  "chapter": "White Scars",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Infantry", "Captain", "Imperium", "Kor'sarro Khan", "Tacticus", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes", "White Scars"],
+  "models": [
+    {"name": "Kor'sarro Khan", "M": "6\"", "T": "5", "SV": "3+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Anzuq", "range": "18\"", "A": "2", "BS": "3+", "S": "4", "AP": "-1", "D": "2", "keywords": ["ANTI-INFANTRY 4+", "CLOSE-QUARTERS", "DEVASTATING WOUNDS: INFANTRY"]},
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Moonfang", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-3", "D": "2", "keywords": ["ANTI-CHARACTER 5+", "DEVASTATING WOUNDS", "PRECISION"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Leader", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "For the Khan!", "summary": ""},
+    {"name": "Trophy Taker", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---white-scars/ed84-3c2a-5346-ca97/kor'sarro-khan"
+}

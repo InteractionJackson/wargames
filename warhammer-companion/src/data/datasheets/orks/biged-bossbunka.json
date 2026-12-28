@@ -1,0 +1,26 @@
+{
+  "name": "Big'ed Bossbunka",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Fortification",
+  "keywords": ["Fortification", "Vehicle", "Transport", "Big'ed Bossbunka", "Frame"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Big'ed Bossbunka", "M": "-", "T": "10", "SV": "3+", "W": "12", "LD": "7+", "OC": "0", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Gaze of Gork - Glare", "range": "24\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1"]},
+    {"name": "Gaze of Gork - Squint", "range": "18\"", "A": "1", "BS": "5+", "S": "12", "AP": "-3", "D": "3", "keywords": []}
+  ],
+  "melee": [],
+  "coreAbilities": ["Deadly Demise ?", "Firing Deck ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Fortification", "summary": ""},
+    {"name": "Raucous Occupants", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Ramshackle Cover", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/f5ac-46c9-972f-c0c3/big'ed-bossbunka"
+}

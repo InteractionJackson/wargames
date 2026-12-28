@@ -1,0 +1,29 @@
+{
+  "name": "Repulsor Executioner",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Smoke", "Imperium", "Transport", "Repulsor Executioner", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Repulsor Executioner", "M": "10\"", "T": "12", "SV": "3+", "W": "16", "LD": "6+", "OC": "5", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Defensive Array", "range": "24\"", "A": "18", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Heavy Laser Destroyer", "range": "72\"", "A": "2", "BS": "3+", "S": "16", "AP": "-4", "D": "D6+4", "keywords": ["DEVASTATING WOUNDS", "HEAVY"]},
+    {"name": "Heavy Onslaught Gatling Cannon", "range": "24\"", "A": "12", "BS": "3+", "S": "6", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE", "SUSTAINED HITS 2: non-MONSTER/VEHICLES"]},
+    {"name": "Macro Plasma Incinerator - Standard", "range": "36\"", "A": "D3+3", "BS": "3+", "S": "9", "AP": "-3", "D": "2", "keywords": ["BLAST 1"]},
+    {"name": "Macro Plasma Incinerator - Supercharge", "range": "36\"", "A": "D3+3", "BS": "3+", "S": "10", "AP": "-4", "D": "3", "keywords": ["BLAST 1", "HAZARDOUS"]},
+    {"name": "Twin heavy bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "6", "WS": "4+", "S": "8", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Transport", "summary": ""},
+    {"name": "Executioner", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/6d49-e23e-978b-7160/repulsor-executioner"
+}

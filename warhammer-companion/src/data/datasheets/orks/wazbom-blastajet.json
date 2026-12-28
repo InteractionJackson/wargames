@@ -1,0 +1,27 @@
+{
+  "name": "Wazbom Blastajet",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Aircraft", "Fly", "Wazbom Blastajet", "Speed Freeks", "Smoke"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Wazbom Blastajet", "M": "-", "T": "9", "SV": "3+", "W": "12", "LD": "7+", "OC": "-", "invuln": "6+", "base": "150x95mm"}
+  ],
+  "ranged": [
+    {"name": "Dual Supa-shoota", "range": "36\"", "A": "8", "BS": "4+", "S": "6", "AP": "-1", "D": "1", "keywords": ["IGNORES COVER", "LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Dual Tellyport Mega-blasta", "range": "24\"", "A": "6", "BS": "4+", "S": "9", "AP": "-2", "D": "3", "keywords": ["BLAST 1", "IGNORES COVER", "RAPID FIRE 6"]},
+    {"name": "Dual Wazbom Mega-kannon", "range": "36\"", "A": "4", "BS": "4+", "S": "12", "AP": "-2", "D": "4", "keywords": ["HAZARDOUS", "IGNORES COVER"]},
+    {"name": "Smasha Gun", "range": "48\"", "A": "4", "BS": "4+", "S": "6", "AP": "-3", "D": "3", "keywords": ["IGNORES COVER"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Damaged", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Go fer da Weak Spot", "summary": ""},
+    {"name": "Blastajet Force Field", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5996-535f-507b-3177/wazbom-blastajet"
+}

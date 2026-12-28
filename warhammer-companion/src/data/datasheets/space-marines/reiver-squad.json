@@ -1,0 +1,28 @@
+{
+  "name": "Reiver Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Smoke", "Phobos", "Reiver Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Reiver Sergeant", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Reiver Squad", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt Carbine", "range": "18\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "PRECISION"]},
+    {"name": "Special-issue Bolt Pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "Monomolecular Combat Knife", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["PRECISION"]}
+  ],
+  "coreAbilities": ["Scouts 6\"", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Fearsome Assault", "summary": ""},
+    {"name": "Terror Troops (Aura)", "summary": ""},
+    {"name": "Grapnel Launchers", "summary": ""},
+    {"name": "Grav-chute", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/72c7-e95f-cade-27d7/reiver-squad"
+}

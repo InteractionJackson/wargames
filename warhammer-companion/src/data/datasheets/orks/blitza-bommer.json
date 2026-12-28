@@ -1,0 +1,24 @@
+{
+  "name": "Blitza-bommer",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Aircraft", "Fly", "Blitza-bommer", "Speed Freeks"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Blitza-bommer", "M": "-", "T": "9", "SV": "3+", "W": "12", "LD": "7+", "OC": "-", "invuln": "6+", "base": "120x92mm"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Dual Supa-shoota", "range": "36\"", "A": "8", "BS": "5+", "S": "6", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Damaged", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Boom Bomb", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/afcb-b401-34f3-80fa/blitza-bommer"
+}

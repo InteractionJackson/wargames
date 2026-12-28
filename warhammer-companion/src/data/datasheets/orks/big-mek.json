@@ -1,0 +1,26 @@
+{
+  "name": "Big Mek",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Infantry", "Character", "Big Mek", "Leader", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Big Mek", "M": "6\"", "T": "5", "SV": "3+", "W": "6", "LD": "7+", "OC": "1", "invuln": null, "base": "50mm"}
+  ],
+  "ranged": [
+    {"name": "Kustom mega-blasta", "range": "24\"", "A": "3", "BS": "4+", "S": "9", "AP": "-2", "D": "3", "keywords": ["HAZARDOUS"]},
+    {"name": "Traktor Blasta", "range": "24\"", "A": "3", "BS": "4+", "S": "6", "AP": "-2", "D": "D3+3", "keywords": ["ANTI-FLY 2+"]}
+  ],
+  "melee": [
+    {"name": "Drilla", "range": "Melee", "A": "3", "WS": "3+", "S": "12", "AP": "-3", "D": "3", "keywords": []},
+    {"name": "Power Klaw", "range": "Melee", "A": "5", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Leader"],
+  "abilities": [
+    {"name": "Shokk-boosta", "summary": ""},
+    {"name": "More Dakka", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/99b2-4eb8-9183-d1f1/big-mek"
+}

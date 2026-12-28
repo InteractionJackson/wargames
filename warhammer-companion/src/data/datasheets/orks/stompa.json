@@ -1,0 +1,29 @@
+{
+  "name": "Stompa",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Transport", "Titanic", "Towering", "Walker", "Stompa", "Frame"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Stompa", "M": "10\"", "T": "14", "SV": "2+", "W": "30", "LD": "6+", "OC": "12", "invuln": "5+", "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Deffkannon and Supa-rokkits", "range": "72\"", "A": "12", "BS": "5+", "S": "14", "AP": "-3", "D": "D6+2", "keywords": ["BLAST 2"]},
+    {"name": "Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Supa-gatler - Aimed", "range": "24\"", "A": "30", "BS": "5+", "S": "7", "AP": "-2", "D": "2", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "SUSTAINED HITS 1"]},
+    {"name": "Supa-gatler - Point Blank", "range": "12\"", "A": "3D6+3", "BS": "-", "S": "7", "AP": "-2", "D": "2", "keywords": ["TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Mega-choppa", "range": "Melee", "A": "6", "WS": "3+", "S": "24", "AP": "-4", "D": "10", "keywords": ["CLEAVE 4"]}
+  ],
+  "coreAbilities": ["Damaged", "Super-Heavy Walker", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Waaagh! Effigy", "summary": ""},
+    {"name": "Idol of Belligerence", "summary": ""},
+    {"name": "Transport", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/4dc0-5822-5cfb-6a02/stompa"
+}

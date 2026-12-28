@@ -1,0 +1,26 @@
+{
+  "name": "Gargantuan Squiggoth",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Monster",
+  "keywords": ["Monster", "Titanic", "Towering", "Transport", "Gargantuan Squiggoth", "Frame"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Gargantuan Squiggoth", "M": "10\"", "T": "13", "SV": "3+", "W": "30", "LD": "7+", "OC": "12", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Kannon - frag", "range": "36\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "RAPID FIRE 6"]},
+    {"name": "Kannon - shell", "range": "36\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "D6+1", "keywords": ["RAPID FIRE 2"]},
+    {"name": "Supa-kannon", "range": "60\"", "A": "8", "BS": "5+", "S": "12", "AP": "-2", "D": "3", "keywords": ["BLAST 1"]}
+  ],
+  "melee": [
+    {"name": "Huge tusks", "range": "Melee", "A": "6", "WS": "3+", "S": "14", "AP": "-3", "D": "12", "keywords": ["CLEAVE 2"]}
+  ],
+  "coreAbilities": ["Firing Deck ?", "Deadly Demise ?", "Waaagh!", "Super-Heavy Walker", "Damaged"],
+  "abilities": [
+    {"name": "Walking Bastion", "summary": ""},
+    {"name": "Transport", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/2cf5-6167-32d7-23df/gargantuan-squiggoth"
+}

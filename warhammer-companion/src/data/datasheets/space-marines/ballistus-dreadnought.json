@@ -1,0 +1,26 @@
+{
+  "name": "Ballistus Dreadnought",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Imperium", "Ballistus Dreadnought", "Dreadnought"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Ballistus Dreadnought", "M": "8\"", "T": "10", "SV": "2+", "W": "12", "LD": "6+", "OC": "4", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Ballistus Lascannon", "range": "48\"", "A": "2", "BS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": []},
+    {"name": "Ballistus Missile Launcher - Frag", "range": "48\"", "A": "D6+6", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Ballistus Missile Launcher - Krak", "range": "48\"", "A": "2", "BS": "3+", "S": "10", "AP": "-2", "D": "D3+3", "keywords": []},
+    {"name": "Storm Bolters", "range": "24\"", "A": "4", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 4"]}
+  ],
+  "melee": [
+    {"name": "Armoured Feet", "range": "Melee", "A": "5", "WS": "3+", "S": "7", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Ballistus Strike", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/fa66-cda4-10fa-4c69/ballistus-dreadnought"
+}

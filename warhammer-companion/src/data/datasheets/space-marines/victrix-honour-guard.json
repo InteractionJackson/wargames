@@ -1,0 +1,26 @@
+{
+  "name": "Victrix Honour Guard",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Victrix Honour Guard", "Tacticus"],
+  "factionKeywords": ["Ultramarines", "Adeptus Astartes"],
+  "models": [
+    {"name": "Victrix Honour Guard", "M": "6\"", "T": "5", "SV": "2+", "W": "3", "LD": "6+", "OC": "2", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Master-crafted Bolt Carbine", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]}
+  ],
+  "melee": [
+    {"name": "Blades of Honour", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": ["PRECISION", "TWIN-LINKED"]},
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "5", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Honour Guard of Macragge", "summary": ""},
+    {"name": "Glory of Ultramar", "summary": ""},
+    {"name": "Banner of Macragge", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/7f97-8d4d-477d-3b35/victrix-honour-guard"
+}

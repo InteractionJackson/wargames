@@ -1,0 +1,26 @@
+{
+  "name": "Incursor Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Smoke", "Phobos", "Incursor Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Incursor Squad", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Incursor Sergeant", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Occulus Bolt Carbine", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "IGNORES COVER"]}
+  ],
+  "melee": [
+    {"name": "Paired Combat Blades", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["SUSTAINED HITS 1"]}
+  ],
+  "coreAbilities": ["Scouts 6\"", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Divinator-class Auspexes", "summary": ""},
+    {"name": "Haywire Mine", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/19ec-f615-a22c-431/incursor-squad"
+}

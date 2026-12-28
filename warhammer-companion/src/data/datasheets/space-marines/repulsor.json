@@ -1,0 +1,29 @@
+{
+  "name": "Repulsor",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Imperium", "Smoke", "Repulsor", "Transport", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Repulsor", "M": "10\"", "T": "12", "SV": "3+", "W": "16", "LD": "6+", "OC": "5", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Defensive Array", "range": "24\"", "A": "18", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Heavy Onslaught Gatling Cannon", "range": "24\"", "A": "12", "BS": "3+", "S": "6", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE", "SUSTAINED HITS 2: non-MONSTER/VEHICLES"]},
+    {"name": "Hunter-slayer missile", "range": "48\"", "A": "1", "BS": "2+", "S": "14", "AP": "-3", "D": "D3+3", "keywords": ["INDIRECT FIRE", "ONE SHOT"]},
+    {"name": "Las-talon", "range": "36\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": []},
+    {"name": "Twin heavy bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1", "TWIN-LINKED"]},
+    {"name": "Twin lascannon", "range": "48\"", "A": "1", "BS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": ["TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "6", "WS": "4+", "S": "8", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Transport", "summary": ""},
+    {"name": "Combat Embarkation", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/b6f6-3b6d-2508-7c12/repulsor"
+}

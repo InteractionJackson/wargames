@@ -1,0 +1,24 @@
+{
+  "name": "Chaplain with Jump Pack",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Chaplain", "Fly", "Jump Pack", "Leader", "Tacticus"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Chaplain with Jump Pack", "M": "12\"", "T": "5", "SV": "3+", "W": "4", "LD": "5+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Absolvor bolt pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Crozius arcanum", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Exhortation of Rage", "summary": ""},
+    {"name": "Litany of Hate", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/6b65-2af1-d055-eb4d/chaplain-with-jump-pack"
+}

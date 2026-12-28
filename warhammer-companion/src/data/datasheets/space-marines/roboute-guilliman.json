@@ -1,0 +1,28 @@
+{
+  "name": "Roboute Guilliman",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Imperium", "Primarch", "Roboute Guilliman", "Monster", "Mobile"],
+  "factionKeywords": ["Adeptus Astartes", "Ultramarines"],
+  "models": [
+    {"name": "Roboute Guilliman", "M": "8\"", "T": "10", "SV": "2+", "W": "16", "LD": "5+", "OC": "4", "invuln": "4+", "base": "60mm"}
+  ],
+  "ranged": [
+    {"name": "Hand of Dominion", "range": "36\"", "A": "4", "BS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1"]}
+  ],
+  "melee": [
+    {"name": "Hand of Dominion", "range": "Melee", "A": "7", "WS": "2+", "S": "14", "AP": "-4", "D": "4", "keywords": ["LETHAL HITS"]},
+    {"name": "The Emperor's Sword", "range": "Melee", "A": "10", "WS": "2+", "S": "10", "AP": "-3", "D": "2", "keywords": ["CLEAVE 2", "DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Feel No Pain 5+", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Author of the Codex", "summary": ""},
+    {"name": "Leader of Astartes", "summary": ""},
+    {"name": "Supreme Commander", "summary": ""},
+    {"name": "Primarch of the XIII (Aura)", "summary": ""},
+    {"name": "Codex Adept", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/49fb-cb39-f830-9ee/roboute-guilliman"
+}

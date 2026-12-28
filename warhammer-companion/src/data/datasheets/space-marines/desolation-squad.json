@@ -1,0 +1,28 @@
+{
+  "name": "Desolation Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Tacticus", "Desolation Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Desolation Squad", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Desolation Sergeant", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Castellan Launcher", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["HEAVY"]},
+    {"name": "Superfrag Rocket Launcher", "range": "48\"", "A": "4", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "HEAVY"]},
+    {"name": "Superkrak Rocket Launcher", "range": "48\"", "A": "1", "BS": "3+", "S": "10", "AP": "-2", "D": "D3+3", "keywords": ["HEAVY"]},
+    {"name": "Vengor launcher", "range": "48\"", "A": "4", "BS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["BLAST 1", "HEAVY", "INDIRECT FIRE"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Targeter Optics", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/d7cd-4833-9dc7-6857/desolation-squad"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Mek Gunz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Mek Gunz", "Grots", "Frame"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Mek Gun", "M": "5\"", "T": "6", "SV": "4+", "W": "6", "LD": "8+", "OC": "2", "invuln": "6+", "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Bubblechukka", "range": "48\"", "A": "8", "BS": "4+", "S": "3", "AP": "-3", "D": "1", "keywords": ["BLAST 3", "LETHAL HITS"]},
+    {"name": "Kustom Mega-kannon", "range": "36\"", "A": "D3+1", "BS": "4+", "S": "12", "AP": "-2", "D": "4", "keywords": ["BLAST 1", "HAZARDOUS"]},
+    {"name": "Smasha Gun", "range": "48\"", "A": "4", "BS": "4+", "S": "7", "AP": "-3", "D": "3", "keywords": ["BLAST 1"]},
+    {"name": "Traktor Kannon", "range": "48\"", "A": "2", "BS": "4+", "S": "6", "AP": "-2", "D": "D3+3", "keywords": ["ANTI-FLY 2+"]}
+  ],
+  "melee": [
+    {"name": "Scavenged Shivs", "range": "Melee", "A": "5", "WS": "5+", "S": "2", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Madcap Artillery", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/be4b-3825-50f7-3407/mek-gunz"
+}

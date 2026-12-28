@@ -1,0 +1,28 @@
+{
+  "name": "Librarian",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Psyker", "Tacticus", "Librarian", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Librarian", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Smite - Focused Witchfire", "range": "24\"", "A": "D3+3", "BS": "3+", "S": "6", "AP": "-2", "D": "2", "keywords": ["DEVASTATING WOUNDS", "HAZARDOUS", "PSYCHIC"]},
+    {"name": "Smite - Witchfire", "range": "24\"", "A": "D6", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["PSYCHIC"]}
+  ],
+  "melee": [
+    {"name": "Force weapon [Psychic]", "range": "Melee", "A": "4", "WS": "3+", "S": "6", "AP": "-2", "D": "2", "keywords": ["PSYCHIC"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Librarius"],
+  "abilities": [
+    {"name": "Veil of Time (Psychic Level 1)", "summary": ""},
+    {"name": "Force Dome (Psychic Level 1)", "summary": ""},
+    {"name": "Psychic Hood", "summary": ""},
+    {"name": "Librarian (Psyker Level 1)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/b62e-cd23-d338-8142/librarian"
+}

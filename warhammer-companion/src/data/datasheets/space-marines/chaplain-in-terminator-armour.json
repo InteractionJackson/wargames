@@ -1,0 +1,25 @@
+{
+  "name": "Chaplain in Terminator Armour",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Terminator", "Chaplain", "Imperium", "Leader"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Chaplain in Terminator Armour", "M": "5\"", "T": "6", "SV": "2+", "W": "5", "LD": "5+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Crozius arcanum", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Zealous Fortitude", "summary": ""},
+    {"name": "Litany of Hate", "summary": ""},
+    {"name": "Relic Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/86ef-6d98-914b-5015/chaplain-in-terminator-armour"
+}

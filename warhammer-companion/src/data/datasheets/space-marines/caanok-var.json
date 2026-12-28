@@ -1,0 +1,24 @@
+{
+  "name": "Caanok Var",
+  "faction": "space-marines",
+  "chapter": "Iron Hands",
+  "role": "Epic Hero",
+  "keywords": ["Infantry", "Character", "Epic Hero", "Imperium", "Terminator", "Captain", "Caanok Var", "Leader"],
+  "factionKeywords": ["Iron Hands", "Adeptus Astartes"],
+  "models": [
+    {"name": "Caanok Var", "M": "5\"", "T": "6", "SV": "2+", "W": "6", "LD": "6+", "OC": "1", "invuln": "4+", "base": "50mm"}
+  ],
+  "ranged": [
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Axiom", "range": "Melee", "A": "5", "WS": "2+", "S": "8", "AP": "-3", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Feel No Pain 5+", "Deep Strike", "Leader", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Cold and Calculating", "summary": ""},
+    {"name": "Cerebrex Logic Engine", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---iron-hands/bea0-eae7-2100-53a7/caanok-var"
+}

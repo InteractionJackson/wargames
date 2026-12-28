@@ -1,0 +1,28 @@
+{
+  "name": "Ghazghkull Thraka",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Epic Hero",
+  "keywords": ["Infantry", "Epic Hero", "Character", "Explosives", "Warboss", "Ghazghkull Thraka"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Ghazghkull Thraka", "M": "8\"", "T": "10", "SV": "2+", "W": "16", "LD": "6+", "OC": "4", "invuln": "4+", "base": "80mm"}
+  ],
+  "ranged": [
+    {"name": "Mork’s Roar - Aimed", "range": "36\"", "A": "12", "BS": "5+", "S": "6", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Mork’s Roar - Point Blank", "range": "9\"", "A": "2D6+2", "BS": "-", "S": "6", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Adamantine 'Eadbutt", "range": "Melee", "A": "1", "WS": "2+", "S": "14", "AP": "-2", "D": "D3+3", "keywords": ["DEVASTATING WOUNDS", "EXTRA ATTACKS", "PRECISION"]},
+    {"name": "Gork’s Klaw", "range": "Melee", "A": "7", "WS": "2+", "S": "14", "AP": "-3", "D": "4", "keywords": ["CLEAVE 2", "DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Waaagh!", "Da Boss"],
+  "abilities": [
+    {"name": "Supreme Commander", "summary": ""},
+    {"name": "Makari, Hoist Dat Banner! (Once per battle, per army)", "summary": ""},
+    {"name": "Da Grand Warlord's Ladz", "summary": ""},
+    {"name": "Prophet of Da Great Waaagh! (Aura)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/473e-73f9-493d-6a0a/ghazghkull-thraka"
+}

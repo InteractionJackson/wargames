@@ -1,0 +1,25 @@
+{
+  "name": "Vulkan He'stan",
+  "faction": "space-marines",
+  "chapter": "Salamanders",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Infantry", "Captain", "Imperium", "Grenades", "Vulkan He'stan", "Tacticus", "Leader"],
+  "factionKeywords": ["Adeptus Astartes", "Salamanders"],
+  "models": [
+    {"name": "Vulkan He'stan", "M": "6\"", "T": "5", "SV": "2+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Gauntlet of the Forge", "range": "12\"", "A": "D6+3", "BS": "-", "S": "6", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Spear of Vulkan", "range": "Melee", "A": "6", "WS": "2+", "S": "7", "AP": "-2", "D": "2", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Feel No Pain 6+", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Forgefather", "summary": ""},
+    {"name": "Seeker of the Unfound", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---salamanders/e1d6-3316-2209-dc77/vulkan-he'stan"
+}

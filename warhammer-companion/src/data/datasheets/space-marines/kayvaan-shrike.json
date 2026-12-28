@@ -1,0 +1,24 @@
+{
+  "name": "Kayvaan Shrike",
+  "faction": "space-marines",
+  "chapter": "Raven Guard",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Infantry", "Imperium", "Fly", "Jump Pack", "Kayvaan Shrike", "Phobos", "Leader", "Smoke", "Explosives", "Captain"],
+  "factionKeywords": ["Adeptus Astartes", "Raven Guard"],
+  "models": [
+    {"name": "Kayvaan Shrike", "M": "12\"", "T": "4", "SV": "3+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Blackout", "range": "18\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["CLOSE-QUARTERS", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "The Raven's Talons", "range": "Melee", "A": "7", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": ["PRECISION", "TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Lone Operative", "Deep Strike", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Trifold Path of Shadow", "summary": ""},
+    {"name": "Echo of the Ravenspire", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---raven-guard/8ec7-1c8b-5540-5f14/kayvaan-shrike"
+}

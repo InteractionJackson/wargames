@@ -1,0 +1,24 @@
+{
+  "name": "Firestrike Servo-Turrets",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Artillery", "Vehicle", "Imperium", "Firestrike Servo-turrets"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Firestrike Servo-Turrets", "M": "5\"", "T": "6", "SV": "2+", "W": "6", "LD": "6+", "OC": "2", "invuln": null, "base": "80mm"}
+  ],
+  "ranged": [
+    {"name": "Twin Firestrike Autocannon", "range": "48\"", "A": "4", "BS": "2+", "S": "9", "AP": "-1", "D": "3", "keywords": ["RAPID FIRE 2", "TWIN-LINKED"]},
+    {"name": "Twin Firestrike Las-talon", "range": "36\"", "A": "2", "BS": "2+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": ["TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Hovering Bulk", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Sentinel Protocols", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/7d2-9663-8ccc-8595/firestrike-servo-turrets"
+}

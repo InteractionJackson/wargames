@@ -1,0 +1,23 @@
+{
+  "name": "Dakkajet",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Fly", "Aircraft", "Dakkajet", "Speed Freeks"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Dakkajet", "M": "-", "T": "9", "SV": "3+", "W": "12", "LD": "7+", "OC": "-", "invuln": "6+", "base": "120x92mm"}
+  ],
+  "ranged": [
+    {"name": "Dual Supa-shoota", "range": "36\"", "A": "8", "BS": "5+", "S": "6", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Damaged", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Strafing Run", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a62d-3859-516c-cf9/dakkajet"
+}

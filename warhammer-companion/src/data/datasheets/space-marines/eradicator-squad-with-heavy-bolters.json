@@ -1,0 +1,24 @@
+{
+  "name": "Eradicator Squad with Heavy Bolters",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Gravis", "Eradicator Squad with Heavy Bolters", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Eradicator Squad with Heavy Bolters", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Heavy Bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 2", "SUSTAINED HITS 1"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": [],
+  "abilities": [
+    {"name": "Overlapping Detonations", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/a5ca-1425-805a-360d/eradicator-squad-with-heavy-bolters"
+}

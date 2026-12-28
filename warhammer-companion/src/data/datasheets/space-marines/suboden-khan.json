@@ -1,0 +1,26 @@
+{
+  "name": "Suboden Khan",
+  "faction": "space-marines",
+  "chapter": "White Scars",
+  "role": "Epic Hero",
+  "keywords": ["Mounted", "Character", "Epic Hero", "Imperium", "Grenades", "Captain", "Suboden Khan", "Leader"],
+  "factionKeywords": ["Adeptus Astartes", "White Scars"],
+  "models": [
+    {"name": "Suboden Khan", "M": "12\"", "T": "6", "SV": "3+", "W": "8", "LD": "6+", "OC": "2", "invuln": "4+", "base": "90x52.5mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Onslaught Gatling Cannon", "range": "24\"", "A": "8", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "melee": [
+    {"name": "Power Sword", "range": "Melee", "A": "3", "WS": "2+", "S": "5", "AP": "-2", "D": "1", "keywords": ["EXTRA ATTACKS", "SUSTAINED HITS 1: non-MONSTER/VEHICLE"]},
+    {"name": "Stormtooth", "range": "Melee", "A": "6", "WS": "2+", "S": "7", "AP": "-3", "D": "2", "keywords": ["LANCE", "ANTI-MONSTER/VEHICLE 4+"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Leader", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Spear of Chogoris", "summary": ""},
+    {"name": "Skilled Riders", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---white-scars/8960-af71-0dcb-747e/suboden-khan"
+}

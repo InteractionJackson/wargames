@@ -1,0 +1,30 @@
+{
+  "name": "Redemptor Dreadnought",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Imperium", "Redemptor Dreadnought", "Dreadnought"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Redemptor Dreadnought", "M": "8\"", "T": "10", "SV": "2+", "W": "12", "LD": "6+", "OC": "4", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Fragstorm Grenade Launchers", "range": "18\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Heavy Flamer", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Heavy Onslaught Gatling Cannon", "range": "24\"", "A": "12", "BS": "3+", "S": "6", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE", "SUSTAINED HITS 2: non-MONSTER/VEHICLES"]},
+    {"name": "Icarus Rocket Pod", "range": "24\"", "A": "3", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["ANTI-FLY 2+"]},
+    {"name": "Macro Plasma Incinerator - Standard", "range": "36\"", "A": "D3+3", "BS": "3+", "S": "9", "AP": "-3", "D": "2", "keywords": ["BLAST 1"]},
+    {"name": "Macro Plasma Incinerator - Supercharge", "range": "36\"", "A": "D3+3", "BS": "3+", "S": "10", "AP": "-4", "D": "3", "keywords": ["BLAST 1", "HAZARDOUS"]},
+    {"name": "Onslaught gatling cannon", "range": "24\"", "A": "8", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE"]},
+    {"name": "Storm Bolters", "range": "24\"", "A": "4", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 4"]}
+  ],
+  "melee": [
+    {"name": "Redemptor Fist", "range": "Melee", "A": "5", "WS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Duty Eternal", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/fcb6-80ca-22a-4771/redemptor-dreadnought"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Darnath Lysander",
+  "faction": "space-marines",
+  "chapter": "Imperial Fists",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Infantry", "Captain", "Imperium", "Terminator", "Darnath Lysander", "Leader"],
+  "factionKeywords": ["Adeptus Astartes", "Imperial Fists"],
+  "models": [
+    {"name": "Darnath Lysander", "M": "5\"", "T": "6", "SV": "2+", "W": "7", "LD": "6+", "OC": "1", "invuln": "4+", "base": "50mm"}
+  ],
+  "ranged": [],
+  "melee": [
+    {"name": "Fist of Dorn", "range": "Melee", "A": "5", "WS": "2+", "S": "10", "AP": "-3", "D": "3", "keywords": ["CLEAVE 1", "DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Leader", "Deep Strike", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Icon of Obstinacy", "summary": ""},
+    {"name": "Rampart", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---imperial-fists/1b9c-5fc3-d8c7-46fa/darnath-lysander"
+}

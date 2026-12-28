@@ -1,0 +1,31 @@
+{
+  "name": "Nobz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Nobz", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Nob", "M": "6\"", "T": "5", "SV": "4+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Big Skorcha", "range": "18\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Kombi-rokkit - Busta Rokkit", "range": "24\"", "A": "1", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Kombi-rokkit - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kustom Big Shoota", "range": "18\"", "A": "8", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Kustom Shoota", "range": "18\"", "A": "4", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Big Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["CLEAVE 2"]},
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Kustom Krumpa", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Ammo Runts (Once per battle, per unit)", "summary": ""},
+    {"name": "Get Out da Way!", "summary": ""},
+    {"name": "Paired Krumpas", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/9c08-238c-554d-1719/nobz"
+}

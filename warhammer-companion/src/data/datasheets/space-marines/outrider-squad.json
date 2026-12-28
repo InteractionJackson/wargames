@@ -1,0 +1,29 @@
+{
+  "name": "Outrider Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Mounted", "Imperium", "Outrider Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Outrider Squad", "M": "12\"", "T": "6", "SV": "3+", "W": "4", "LD": "6+", "OC": "2", "invuln": null, "base": "90x52.5mm"},
+    {"name": "Outrider Sergeant", "M": "12\"", "T": "6", "SV": "3+", "W": "4", "LD": "6+", "OC": "2", "invuln": null, "base": "90x52.5mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Standard)", "range": "12\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Supercharge)", "range": "12\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]},
+    {"name": "Twin bolt rifle", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "RAPID FIRE 2", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Chainsword", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Power weapon", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": []},
+    {"name": "Thunder Hammer", "range": "Melee", "A": "3", "WS": "4+", "S": "8", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Full-throttle Assault", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/da66-4d12-2b43-4360/outrider-squad"
+}

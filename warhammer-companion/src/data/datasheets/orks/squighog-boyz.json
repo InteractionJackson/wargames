@@ -1,0 +1,29 @@
+{
+  "name": "Squighog Boyz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Mounted", "Beast Snagga", "Squighog Boyz", "Explosives", "Mobile"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Nob on Smasha Squig", "M": "10\"", "T": "6", "SV": "4+", "W": "4", "LD": "7+", "OC": "2", "invuln": "6+", "base": "90x52.5mm"},
+    {"name": "Squighog Boyz", "M": "10\"", "T": "6", "SV": "4+", "W": "3", "LD": "7+", "OC": "2", "invuln": "6+", "base": "75x42mm"}
+  ],
+  "ranged": [
+    {"name": "Saddlegit's Shiv", "range": "9\"", "A": "1", "BS": "4+", "S": "3", "AP": "0", "D": "1", "keywords": ["ASSAULT"]},
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Stikka (ranged)", "range": "9\"", "A": "1", "BS": "5+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+", "ASSAULT"]}
+  ],
+  "melee": [
+    {"name": "Big Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+", "CLEAVE 2"]},
+    {"name": "Squig Jaws", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "-1", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Stikka (melee)", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Brutal Impact", "summary": ""},
+    {"name": "Bomb Squig (Once per battle, per unit)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/6c12-6df4-9d3a-2cc/squighog-boyz"
+}

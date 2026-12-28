@@ -1,0 +1,29 @@
+{
+  "name": "Land Raider Crusader",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Land Raider Crusader", "Smoke", "Imperium", "Transport", "Land Raider", "Frame", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Land Raider Crusader", "M": "12\"", "T": "12", "SV": "2+", "W": "16", "LD": "6+", "OC": "5", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Hunter-killer missile", "range": "48\"", "A": "1", "BS": "2+", "S": "14", "AP": "-3", "D": "D3+3", "keywords": ["ONE SHOT"]},
+    {"name": "Hurricane Bolter", "range": "24\"", "A": "6", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 6", "TWIN-LINKED"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]},
+    {"name": "Twin assault cannon", "range": "24\"", "A": "6", "BS": "3+", "S": "6", "AP": "-2", "D": "1", "keywords": ["SUSTAINED HITS 1", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Tracks", "range": "Melee", "A": "6", "WS": "4+", "S": "8", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Transport", "summary": ""},
+    {"name": "Fury of the Machine Spirit", "summary": ""},
+    {"name": "Assault Ramp", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/e7d6-b926-8592-d625/land-raider-crusader"
+}

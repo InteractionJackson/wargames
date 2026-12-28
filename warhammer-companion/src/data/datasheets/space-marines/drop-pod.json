@@ -1,0 +1,21 @@
+{
+  "name": "Drop Pod",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Dedicated Transport",
+  "keywords": ["Vehicle", "Imperium", "Drop Pod", "Transport", "Dedicated Transport", "Frame"],
+  "factionKeywords": [],
+  "models": [
+    {"name": "Drop Pod", "M": "-", "T": "7", "SV": "3+", "W": "8", "LD": "6+", "OC": "-", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [],
+  "melee": [],
+  "coreAbilities": ["Deadly Demise ?", "Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Drop Pod Assault", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Deployment Complete", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/c4d5-4a1b-2b29-d473/drop-pod"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Gladiator Valiant",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Smoke", "Imperium", "Gladiator Valiant", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Gladiator Valiant", "M": "10\"", "T": "10", "SV": "3+", "W": "12", "LD": "6+", "OC": "3", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Defensive Array", "range": "24\"", "A": "6", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 6"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Twin Las-talon", "range": "36\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": ["TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Priority Target Acquisition", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/af30-8cda-c8d2-4ac3/gladiator-valiant"
+}

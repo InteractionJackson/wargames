@@ -1,0 +1,24 @@
+{
+  "name": "Apothecary",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Imperium", "Tacticus", "Infantry", "Apothecary", "Support"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Apothecary", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Absolvor bolt pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Reductor Pistol", "range": "Melee", "A": "1", "WS": "3+", "S": "5", "AP": "-4", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Servo-armature", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Support", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Narthecium", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/a74c-27a6-a054-e13c/apothecary"
+}

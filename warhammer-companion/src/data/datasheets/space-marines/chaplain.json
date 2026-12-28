@@ -1,0 +1,24 @@
+{
+  "name": "Chaplain",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Grenades", "Tacticus", "Imperium", "Chaplain", "Leader"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Chaplain", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "5+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Absolvor bolt pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Crozius arcanum", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Litany of Hate", "summary": ""},
+    {"name": "Spiritual Leader", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/dfb5-f763-308d-e0d9/chaplain"
+}

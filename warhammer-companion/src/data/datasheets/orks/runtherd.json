@@ -1,0 +1,23 @@
+{
+  "name": "Runtherd",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Infantry", "Character", "Support", "Runtherd"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Runtherd", "M": "6\"", "T": "5", "SV": "5+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"]}
+  ],
+  "melee": [
+    {"name": "Runtherd's Toolz", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Support"],
+  "abilities": [
+    {"name": "That'll Learn Ya (Once per battle round, per unit)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/d792-2425-8c4f-5b24/runtherd"
+}

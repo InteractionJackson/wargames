@@ -1,0 +1,28 @@
+{
+  "name": "Captain on Bike",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Captain", "Imperium", "Mounted", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Captain on Bike", "M": "12\"", "T": "6", "SV": "3+", "W": "6", "LD": "6+", "OC": "2", "invuln": "4+", "base": "-"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol - standard", "range": "12\"", "A": "1", "BS": "2+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol - supercharge", "range": "12\"", "A": "1", "BS": "2+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]},
+    {"name": "Twin bolt rifle", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "RAPID FIRE 2", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Thunder Hammer", "range": "Melee", "A": "5", "WS": "3+", "S": "8", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Into the Fray", "summary": ""},
+    {"name": "Strategic Acumen", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/a388-53ee-bb25-8639/captain-on-bike"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Beastboss",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Beast Snagga", "Beastboss", "Warboss", "Leader"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Beastboss", "M": "6\"", "T": "6", "SV": "4+", "W": "6", "LD": "6+", "OC": "1", "invuln": "5+", "base": "50mm"}
+  ],
+  "ranged": [
+    {"name": "Shoota", "range": "18\"", "A": "2", "BS": "4+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]}
+  ],
+  "melee": [
+    {"name": "Beast Snagga Klaw and Beastchoppa", "range": "Melee", "A": "6", "WS": "2+", "S": "12", "AP": "-2", "D": "2", "keywords": ["SUSTAINED HITS 2: MONSTER/VEHICLE"]}
+  ],
+  "coreAbilities": ["Feel No Pain 6+", "Waaagh!", "Da Boss", "Leader"],
+  "abilities": [
+    {"name": "Dodge Dis!", "summary": ""},
+    {"name": "Keep Huntin'! (Once per battle round, per army)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/2f80-26a6-9486-b348/beastboss"
+}
