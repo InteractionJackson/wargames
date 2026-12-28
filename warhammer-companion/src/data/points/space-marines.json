@@ -1,0 +1,3173 @@
+{
+  "faction": "space-marines",
+  "version": "v1.7",
+  "source": "https://40k-rules.warhammer-community.com/en/space-marines",
+  "detachments": [
+    {
+      "id": "assault-brethren",
+      "name": "Assault Brethren",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": "Doctrines",
+      "enhancements": [
+        {
+          "id": "furious-assault",
+          "name": "Furious Assault",
+          "points": 15,
+          "upgrade": true
+        },
+        {
+          "id": "imperiums-sword",
+          "name": "Imperium’s Sword",
+          "points": 30,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "blade-of-ultramar",
+      "name": "Blade of Ultramar",
+      "dp": 3,
+      "dispositions": [
+        "Take and Hold",
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "armour-of-antoninus",
+          "name": "Armour of Antoninus",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "oath-of-macragge",
+          "name": "Oath of Macragge",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "student-of-the-codex",
+          "name": "Student of the Codex",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "veteran-of-behemoth",
+          "name": "Veteran of Behemoth",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "ceramite-sentinels",
+      "name": "Ceramite Sentinels",
+      "dp": 2,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "castellum-omnivox",
+          "name": "Castellum Omnivox",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "defensive-mastery",
+          "name": "Defensive Mastery",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "honour-indefatigable",
+          "name": "Honour Indefatigable",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "spy-skull-data-link",
+          "name": "Spy-skull Data Link",
+          "points": 10,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "deathwatch-support",
+      "name": "Deathwatch Support",
+      "dp": 1,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "beacon-angelis",
+          "name": "Beacon Angelis",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "devastator-brethren",
+      "name": "Devastator Brethren",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": "Doctrines",
+      "enhancements": [
+        {
+          "id": "honour-of-vigilance",
+          "name": "Honour of Vigilance",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "master-forged-firearms",
+          "name": "Master-forged Firearms",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "forgefathers-seekers",
+      "name": "Forgefather’s Seekers",
+      "dp": 2,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "adamantine-mantle",
+          "name": "Adamantine Mantle",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "forged-in-battle",
+          "name": "Forged in Battle",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "immolator",
+          "name": "Immolator",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "war-tempered-artifice",
+          "name": "War-tempered Artifice",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-task-force",
+      "name": "Gauntlet Task Force",
+      "dp": 1,
+      "dispositions": [
+        "Reconnaissance"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "damocles-class-uplink",
+          "name": "Damocles-class Uplink",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "linebreaker-onslaught",
+          "name": "Linebreaker Onslaught",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "gladius-task-force",
+      "name": "Gladius Task Force",
+      "dp": 3,
+      "dispositions": [
+        "Take and Hold",
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "adept-of-the-codex",
+          "name": "Adept of the Codex",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "artificer-armour",
+          "name": "Artificer Armour",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "laurels-of-triumph",
+          "name": "Laurels of Triumph",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "standard-of-the-emperor-ascendant",
+          "name": "Standard of the Emperor Ascendant",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "gravis-linebreaker-force",
+      "name": "Gravis Linebreaker Force",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": "Gravis",
+      "enhancements": [
+        {
+          "id": "indefatigable-fortitude",
+          "name": "Indefatigable Fortitude",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "relentless-advance",
+          "name": "Relentless Advance",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "gravis-siege-force",
+      "name": "Gravis Siege Force",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": "Gravis",
+      "enhancements": [
+        {
+          "id": "immovable-conquerors",
+          "name": "Immovable Conquerors",
+          "points": 15,
+          "upgrade": true
+        },
+        {
+          "id": "narthecis-gauntlet",
+          "name": "Narthecis Gauntlet",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "ironclad-champions",
+      "name": "Ironclad Champions",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "artificer-sarcophagus",
+          "name": "Artificer Sarcophagus",
+          "points": 40,
+          "upgrade": true
+        },
+        {
+          "id": "venerable-champion-aura",
+          "name": "Venerable Champion (Aura)",
+          "points": 30,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "ironstorm-spearhead",
+      "name": "Ironstorm Spearhead",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": "Ironstorm",
+      "enhancements": [
+        {
+          "id": "gunnery-honours",
+          "name": "Gunnery Honours",
+          "points": 15,
+          "upgrade": true
+        },
+        {
+          "id": "redoubtable-machine-spirit",
+          "name": "Redoubtable Machine Spirit",
+          "points": 25,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "medusas-wrath",
+      "name": "Medusa's Wrath",
+      "dp": 2,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": "Ironstorm",
+      "enhancements": [
+        {
+          "id": "adept-of-the-omnissiah",
+          "name": "Adept of the Omnissiah",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "master-of-the-machine-war",
+          "name": "Master of the Machine War",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "target-augury-web",
+          "name": "Target Augury Web",
+          "points": 30,
+          "upgrade": false
+        },
+        {
+          "id": "the-flesh-is-weak",
+          "name": "The Flesh is Weak",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "phobos-shadow-force",
+      "name": "Phobos Shadow Force",
+      "dp": 1,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": "Phobos",
+      "enhancements": [
+        {
+          "id": "execute-and-redeploy",
+          "name": "Execute and Redeploy",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "venator-omni-auspex",
+          "name": "Venator Omni-auspex",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "phobos-shock-force",
+      "name": "Phobos Shock Force",
+      "dp": 1,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": "Phobos",
+      "enhancements": [
+        {
+          "id": "seal-of-shrouding",
+          "name": "Seal of Shrouding",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "venator-omni-auspex",
+          "name": "Venator Omni-auspex",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "shadowmark-talon",
+      "name": "Shadowmark Talon",
+      "dp": 2,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": "Phobos",
+      "enhancements": [
+        {
+          "id": "blackwing-shroud",
+          "name": "Blackwing Shroud",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "coronal-susurrant",
+          "name": "Coronal Susurrant",
+          "points": 30,
+          "upgrade": false
+        },
+        {
+          "id": "hunters-instincts",
+          "name": "Hunter’s Instincts",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "umbral-raptor",
+          "name": "Umbral Raptor",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "spearpoint-task-force",
+      "name": "Spearpoint Task Force",
+      "dp": 2,
+      "dispositions": [
+        "Reconnaissance"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "chogorian-huntmaster",
+          "name": "Chogorian Huntmaster",
+          "points": 20,
+          "upgrade": true
+        },
+        {
+          "id": "hunters-eye",
+          "name": "Hunter’s Eye",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "spearpoint-paragon",
+          "name": "Spearpoint Paragon",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "stormseers-wisdom",
+          "name": "Stormseers' Wisdom",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "stormlance-task-force",
+      "name": "Stormlance Task Force",
+      "dp": 1,
+      "dispositions": [
+        "Reconnaissance"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "auspex-triangulation-shrines",
+          "name": "Auspex Triangulation Shrines",
+          "points": 10,
+          "upgrade": true
+        },
+        {
+          "id": "supercharged-engines",
+          "name": "Supercharged Engines",
+          "points": 10,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "tactical-brethren",
+      "name": "Tactical Brethren",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": "Doctrines",
+      "enhancements": [
+        {
+          "id": "laurels-of-vigilance",
+          "name": "Laurels of Vigilance",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "tactical-insight",
+          "name": "Tactical Insight",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "tacticus-attack-force",
+      "name": "Tacticus Attack Force",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": "Tacticus",
+      "enhancements": [
+        {
+          "id": "martial-paragon",
+          "name": "Martial Paragon",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "spearpoint-war-leader",
+          "name": "Spearpoint War Leader",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "tacticus-firestorm-force",
+      "name": "Tacticus Firestorm Force",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": "Tacticus",
+      "enhancements": [
+        {
+          "id": "cyber-familiar",
+          "name": "Cyber-familiar",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "tempered-in-battle-aura",
+          "name": "Tempered in Battle (Aura)",
+          "points": 10,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "terminator-storm-force",
+      "name": "Terminator Storm Force",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": "Terminator",
+      "enhancements": [
+        {
+          "id": "champion-of-the-first-company",
+          "name": "Champion of the First Company",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "corporeum-reliquary",
+          "name": "Corporeum Reliquary",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "aggressor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 95
+            },
+            {
+              "models": 6,
+              "points": 190
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "ancient",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 40
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "ancient-in-terminator-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 95
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "deathwatch-terminator-squad",
+        "deathwing-knights",
+        "deathwing-terminator-squad",
+        "terminator-assault-squad",
+        "terminator-squad",
+        "wolf-guard-terminators"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "apothecary",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 45
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "apothecary-biologis",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 60
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "aggressor-squad",
+        "eradicator-squad-with-heavy-bolters",
+        "eradicator-squad-with-melta-rifles",
+        "heavy-intercessor-squad",
+        "indomitor-kill-team"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "assault-intercessor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 80
+            },
+            {
+              "models": 10,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "assault-intercessors-with-jump-packs",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 90
+            },
+            {
+              "models": 10,
+              "points": 180
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 100
+            },
+            {
+              "models": 10,
+              "points": 190
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "astraeus",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 550
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 650
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "ballistus-dreadnought",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 150
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 170
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "bladeguard-ancient",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "bladeguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "bladeguard-veteran-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 95
+            },
+            {
+              "models": 6,
+              "points": 190
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 115
+            },
+            {
+              "models": 6,
+              "points": 210
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "brutalis-dreadnought",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 160
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "captain",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad",
+        "vanguard-veteran-squad",
+        "victrix-honour-guard"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-in-gravis-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "aggressor-squad",
+        "eradicator-squad-with-heavy-bolters",
+        "eradicator-squad-with-melta-rifles",
+        "heavy-intercessor-squad",
+        "indomitor-kill-team"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-in-phobos-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "eliminator-squad",
+        "incursor-squad",
+        "infiltrator-squad",
+        "reiver-squad",
+        "scout-squad",
+        "spectrus-kill-team",
+        "wolf-scouts"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-in-terminator-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "deathwatch-terminator-squad",
+        "deathwing-knights",
+        "deathwing-terminator-squad",
+        "terminator-assault-squad",
+        "terminator-squad",
+        "wolf-guard-terminators"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-on-bike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 110
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "outrider-squad",
+        "ravenwing-black-knights"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-with-jump-pack",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessors-with-jump-packs",
+        "sanguinary-guard",
+        "talonstrike-kill-team",
+        "vanguard-veteran-squad-with-jump-packs"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "chaplain",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 60
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "crusader-squad",
+        "death-company-marines",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "chaplain-in-terminator-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "deathwatch-terminator-squad",
+        "deathwing-knights",
+        "deathwing-terminator-squad",
+        "terminator-assault-squad",
+        "terminator-squad",
+        "wolf-guard-terminators"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "chaplain-on-bike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 95
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "outrider-squad",
+        "ravenwing-black-knights"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "chaplain-with-jump-pack",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessors-with-jump-packs",
+        "death-company-marines-with-jump-packs",
+        "talonstrike-kill-team",
+        "vanguard-veteran-squad-with-jump-packs"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "company-heroes",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 4,
+              "points": 135
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 4,
+              "points": 155
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "damned-legionnaires",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "desolation-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 140
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 150
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "vengor-launcher",
+          "name": "Vengor Launcher",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "drop-pod",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 60
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "eliminator-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 85
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 95
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "las-fusil",
+          "name": "Las Fusil",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "eradicator-squad-with-heavy-bolters",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 100
+            },
+            {
+              "models": 6,
+              "points": 215
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 130
+            },
+            {
+              "models": 6,
+              "points": 245
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "eradicator-squad-with-melta-rifles",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 110
+            },
+            {
+              "models": 6,
+              "points": 200
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 130
+            },
+            {
+              "models": 6,
+              "points": 220
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "firestrike-servo-turrets",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            },
+            {
+              "models": 2,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gladiator-lancer",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 160
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gladiator-reaper",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 185
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gladiator-valiant",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 185
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "heavy-intercessor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 115
+            },
+            {
+              "models": 10,
+              "points": 230
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "hellblaster-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 115
+            },
+            {
+              "models": 10,
+              "points": 230
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 130
+            },
+            {
+              "models": 10,
+              "points": 245
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "impulsor",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 100
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "orbital-comms-array",
+          "name": "Orbital Comms Array",
+          "points": 10
+        },
+        {
+          "id": "bellicatus-missile-array",
+          "name": "Bellicatus Missile Array",
+          "points": 5
+        },
+        {
+          "id": "ironhail-skytalon-array",
+          "name": "Ironhail Skytalon Array",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "inceptor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 130
+            },
+            {
+              "models": 6,
+              "points": 260
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 150
+            },
+            {
+              "models": 6,
+              "points": 280
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "incursor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 95
+            },
+            {
+              "models": 10,
+              "points": 170
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 105
+            },
+            {
+              "models": 10,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "infernus-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 95
+            },
+            {
+              "models": 10,
+              "points": 190
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 105
+            },
+            {
+              "models": 10,
+              "points": 200
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "infiltrator-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 85
+            },
+            {
+              "models": 10,
+              "points": 150
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "intercessor-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 80
+            },
+            {
+              "models": 10,
+              "points": 150
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "invader-atvs",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 65
+            },
+            {
+              "models": 2,
+              "points": 130
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            },
+            {
+              "models": 2,
+              "points": 140
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "multi-melta",
+          "name": "Multi-melta",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "invictor-tactical-warsuit",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 145
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "judiciar",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 50
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "fortis-kill-team",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "land-raider",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 245
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 265
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "land-raider-crusader",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 220
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 240
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "land-raider-redeemer",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 260
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 280
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "land-speeder",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 125
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "librarian",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "librarian-in-phobos-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 95
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "eliminator-squad",
+        "incursor-squad",
+        "infiltrator-squad",
+        "reiver-squad",
+        "scout-squad",
+        "spectrus-kill-team",
+        "wolf-scouts"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "librarian-in-terminator-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "deathwatch-terminator-squad",
+        "deathwing-knights",
+        "deathwing-terminator-squad",
+        "terminator-assault-squad",
+        "terminator-squad",
+        "wolf-guard-terminators"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "lieutenant",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 50
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "crusader-squad",
+        "deathwatch-veterans",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "hellblaster-squad",
+        "infernus-squad",
+        "inner-circle-companions",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "sword-brethren-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "lieutenant-in-phobos-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 40
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "eliminator-squad",
+        "incursor-squad",
+        "infiltrator-squad",
+        "reiver-squad",
+        "spectrus-kill-team",
+        "wolf-scouts"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "lieutenant-with-combi-weapon",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "outrider-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 90
+            },
+            {
+              "models": 6,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "redemptor-dreadnought",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 180
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 200
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "macro-plasma-incinerator",
+          "name": "Macro plasma incinerator",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "reiver-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 85
+            },
+            {
+              "models": 10,
+              "points": 165
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "repulsor",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 200
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 220
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "repulsor-executioner",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 270
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 290
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "heavy-laser-destroyer",
+          "name": "Heavy Laser Destroyer",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "rhino",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 75
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "scout-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 65
+            },
+            {
+              "models": 10,
+              "points": 120
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "sternguard-veteran-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 105
+            },
+            {
+              "models": 10,
+              "points": 210
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 120
+            },
+            {
+              "models": 10,
+              "points": 225
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "storm-speeder-hailstrike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 110
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 120
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "storm-speeder-hammerstrike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 140
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 155
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "storm-speeder-thunderstrike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 155
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 170
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "techmarine",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 55
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "crusader-squad",
+        "decimus-kill-team",
+        "desolation-squad",
+        "fortis-kill-team",
+        "intercessor-squad",
+        "sword-brethren-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "terminator-assault-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 170
+            },
+            {
+              "models": 10,
+              "points": 360
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 210
+            },
+            {
+              "models": 10,
+              "points": 400
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "storm-shield",
+          "name": "Storm Shield",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "terminator-squad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 190
+            },
+            {
+              "models": 10,
+              "points": 400
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 230
+            },
+            {
+              "models": 10,
+              "points": 440
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "chainfist",
+          "name": "Chainfist",
+          "points": 5
+        },
+        {
+          "id": "cyclone-missile-launcher",
+          "name": "Cyclone Missile Launcher",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "thunderhawk-gunship",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 850
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 950
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "vanguard-veteran-squad-with-jump-packs",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 100
+            },
+            {
+              "models": 10,
+              "points": 210
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 120
+            },
+            {
+              "models": 10,
+              "points": 230
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "darnath-lysander",
+      "chapter": "Imperial Fists",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "terminator-assault-squad",
+        "terminator-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "tor-garadon",
+      "chapter": "Imperial Fists",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "aggressor-squad",
+        "eradicator-squad-with-heavy-bolters",
+        "eradicator-squad-with-melta-rifles",
+        "heavy-intercessor-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "caanok-var",
+      "chapter": "Iron Hands",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 110
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "terminator-assault-squad",
+        "terminator-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "iron-father-feirros",
+      "chapter": "Iron Hands",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 105
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "aggressor-squad",
+        "eradicator-squad-with-heavy-bolters",
+        "eradicator-squad-with-melta-rifles",
+        "heavy-intercessor-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "adrax-agatone",
+      "chapter": "Salamanders",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "infernus-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "vulkan-hestan",
+      "chapter": "Salamanders",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 105
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "eradicator-squad-with-melta-rifles",
+        "infernus-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "aethon-shaan",
+      "chapter": "Raven Guard",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 105
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "kayvaan-shrike",
+      "chapter": "Raven Guard",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 95
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessors-with-jump-packs",
+        "vanguard-veteran-squad-with-jump-packs"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "captain-titus",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "hellblaster-squad",
+        "infernus-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "cato-sicarius",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "victrix-honour-guard"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "chief-librarian-tigurius",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "desolation-squad",
+        "infernus-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "kaius-konorius",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 100
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad",
+        "victrix-honour-guard"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "marneus-calgar",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 200
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "aggressor-squad",
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "eradicator-squad-with-heavy-bolters",
+        "eradicator-squad-with-melta-rifles",
+        "heavy-intercessor-squad",
+        "infernus-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "terminator-assault-squad",
+        "terminator-squad",
+        "vanguard-veteran-squad",
+        "victrix-honour-guard"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "roboute-guilliman",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 430
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "victrix-honour-guard",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 120
+            },
+            {
+              "models": 6,
+              "points": 250
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 150
+            },
+            {
+              "models": 6,
+              "points": 280
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "banner-of-macragge",
+          "name": "Banner of Macragge",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "wardens-of-ultramar",
+      "chapter": "Ultramarines",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 6,
+              "points": 135
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "korsarro-khan",
+      "chapter": "White Scars",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "assault-intercessor-squad",
+        "bladeguard-veteran-squad",
+        "company-heroes",
+        "intercessor-squad",
+        "sternguard-veteran-squad",
+        "vanguard-veteran-squad"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "suboden-khan",
+      "chapter": "White Scars",
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 105
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "outrider-squad"
+      ],
+      "wargear": []
+    }
+  ]
+}

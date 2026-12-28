@@ -1,16 +1,31 @@
-# React + Vite
+# 40k Grump
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Build an army, check its points and look up units and rules. Armies are saved in the browser on your device.
 
-Currently, two official plugins are available:
+```sh
+npm install
+npm run dev            # run it locally
+npm test               # army rules and data tests
+npm run lint
+npm run build
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Update the points
 
-## React Compiler
+```sh
+npm run import:points
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This reads the [Munitorum Field Manual](https://40k-rules.warhammer-community.com/en) and lists each unit price that changed. If the page looks wrong, or a unit has no stat file, it saves nothing and says why. Points live in `src/data/points`. Don't edit them by hand, because the next import replaces them.
 
-## Expanding the ESLint configuration
+## Update the stats
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Edit the files in [`src/data/datasheets`](src/data/datasheets), then run `npm run check:data`.
+
+## What gets checked
+
+- Points, including higher prices for extra copies
+- Detachment points and detachments that can't be combined
+- Copies of each unit, enhancements, leaders and Warlord
+
+Detachment restrictions and weapon combinations are not checked. Skirmish (500 points) is a house rule with half of Incursion's limits. The rules are in `src/lib/army.js`, and the short rule reminders are in `src/data/rules.js`.
