@@ -1,0 +1,28 @@
+{
+  "name": "Deff Dread",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Deff Dread"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Deff Dread", "M": "8\"", "T": "9", "SV": "2+", "W": "8", "LD": "7+", "OC": "3", "invuln": "6+", "base": "60mm"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Kustom Mega-blasta", "range": "24\"", "A": "3", "BS": "5+", "S": "9", "AP": "-2", "D": "3", "keywords": ["HAZARDOUS"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Dread Klaws", "range": "Melee", "A": "5", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": ["CLEAVE 1"]},
+    {"name": "Extra Klaw", "range": "Melee", "A": "1", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": ["EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Dead 'Ard", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/b3d0-f6cd-c898-bfa4/deff-dread"
+}

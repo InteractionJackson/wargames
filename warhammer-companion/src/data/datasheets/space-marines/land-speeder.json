@@ -1,0 +1,26 @@
+{
+  "name": "Land Speeder",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Fly", "Imperium", "Land Speeder", "Speeder", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Land Speeder", "M": "14\"", "T": "8", "SV": "3+", "W": "9", "LD": "6+", "OC": "3", "invuln": null, "base": "105x70mm"}
+  ],
+  "ranged": [
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Onslaught gatling cannon", "range": "24\"", "A": "8", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE"]},
+    {"name": "Pyrecannon", "range": "12\"", "A": "4", "BS": "-", "S": "6", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Stormfury Missile Launcher", "range": "48\"", "A": "1", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": []}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Deep Strike"],
+  "abilities": [
+    {"name": "Purgation Run", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/031c-5afa-268d-9b47/land-speeder"
+}

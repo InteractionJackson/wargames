@@ -1,0 +1,24 @@
+{
+  "name": "Gretchin",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Gretchin", "Grots"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Gretchin", "M": "6\"", "T": "2", "SV": "6+", "W": "1", "LD": "8+", "OC": "1", "invuln": null, "base": "25mm"}
+  ],
+  "ranged": [
+    {"name": "Grot Blasta", "range": "12\"", "A": "1", "BS": "4+", "S": "3", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Scavenged Shivs", "range": "Melee", "A": "1", "WS": "5+", "S": "2", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Stealth", "Infiltrators"],
+  "abilities": [
+    {"name": "Downtrodden", "summary": ""},
+    {"name": "Thievin’ Scavengers", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/8e01-6763-69a8-a25a/gretchin"
+}

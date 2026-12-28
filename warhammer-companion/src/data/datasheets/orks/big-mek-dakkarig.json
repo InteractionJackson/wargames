@@ -1,0 +1,25 @@
+{
+  "name": "Big Mek Dakkarig",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Vehicle", "Big Mek", "Big Mek Dakkarig", "Walker", "Character"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Big Mek Dakkarig", "M": "8\"", "T": "8", "SV": "3+", "W": "11", "LD": "7+", "OC": "3", "invuln": "5+", "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Blitzkannon", "range": "24\"", "A": "8", "BS": "4+", "S": "7", "AP": "-2", "D": "2", "keywords": ["IGNORES COVER", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Multi-busta Launcha", "range": "24\"", "A": "6", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": ["IGNORES COVER", "LETHAL HITS"]}
+  ],
+  "melee": [
+    {"name": "Stompy Feet", "range": "Melee", "A": "4", "WS": "3+", "S": "6", "AP": "-1", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Even More Dakka", "summary": ""},
+    {"name": "Blitz Dem Gitz!", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/c5f9-b0ad-28ca-c6be/big-mek-dakkarig"
+}

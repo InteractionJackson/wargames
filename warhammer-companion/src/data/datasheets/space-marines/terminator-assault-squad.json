@@ -1,0 +1,26 @@
+{
+  "name": "Terminator Assault Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Terminator Assault Squad", "Terminator"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Assault Terminator Sergeant", "M": "5\"", "T": "6", "SV": "2+", "W": "3", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"},
+    {"name": "Assault Terminator w/ Storm Shield", "M": "5\"", "T": "6", "SV": "2+", "W": "4", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"},
+    {"name": "Assault Terminator w/ Lightning Claws", "M": "5\"", "T": "6", "SV": "2+", "W": "3", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [],
+  "melee": [
+    {"name": "Thunder Hammer", "range": "Melee", "A": "3", "WS": "3+", "S": "8", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]},
+    {"name": "Twin Lightning Claws", "range": "Melee", "A": "6", "WS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": ["TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Terminatus Assault", "summary": ""},
+    {"name": "Teleport Homer", "summary": ""},
+    {"name": "Storm Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/adb8-cae3-4bd2-e08e/terminator-assault-squad"
+}

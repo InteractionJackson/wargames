@@ -1,0 +1,24 @@
+{
+  "name": "Boss Snikrot",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Infantry", "Character", "Boss Snikrot", "Smoke", "Leader", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Boss Snikrot", "M": "6\"", "T": "5", "SV": "5+", "W": "6", "LD": "6+", "OC": "1", "invuln": "5+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "Mork’s Teef", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": ["ANTI-INFANTRY 2+", "PRECISION"]}
+  ],
+  "coreAbilities": ["Infiltrators", "Stealth", "Waaagh!", "Lone Operative", "Leader"],
+  "abilities": [
+    {"name": "Deff from the Shadows (First battle round onwards)", "summary": ""},
+    {"name": "Kunnin’ Infiltrator", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/e2d-60fc-decf-8062/boss-snikrot"
+}

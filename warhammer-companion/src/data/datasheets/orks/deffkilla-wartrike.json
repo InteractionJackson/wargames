@@ -1,0 +1,27 @@
+{
+  "name": "Deffkilla Wartrike",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Mounted", "Warboss", "Deffkilla Wartrike", "Character", "Speed Freeks", "Leader"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Deffkilla Wartrike", "M": "12\"", "T": "6", "SV": "4+", "W": "9", "LD": "6+", "OC": "3", "invuln": "5+", "base": "150x95mm"}
+  ],
+  "ranged": [
+    {"name": "Boomstikks", "range": "12\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Snagga Klaw", "range": "12\"", "A": "1", "BS": "5+", "S": "7", "AP": "-2", "D": "2", "keywords": ["ASSAULT", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "Killa Jet - Burna", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLEAVE 1", "EXTRA ATTACKS"]},
+    {"name": "Killa Jet - Cutta", "range": "Melee", "A": "1", "WS": "3+", "S": "10", "AP": "-3", "D": "D6+2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Snagga Klaw", "range": "Melee", "A": "5", "WS": "2+", "S": "7", "AP": "-2", "D": "2", "keywords": ["CLEAVE 2"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Da Boss", "Leader", "Waaagh!"],
+  "abilities": [
+    {"name": "Get Back in da Race! (Once per battle round, per army)", "summary": ""},
+    {"name": "Fuel-mixa Grot", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/8816-46a6-6b0f-833d/deffkilla-wartrike"
+}

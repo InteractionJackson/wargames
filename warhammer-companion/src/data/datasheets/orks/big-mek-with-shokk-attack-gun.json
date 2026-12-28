@@ -1,0 +1,24 @@
+{
+  "name": "Big Mek with Shokk Attack Gun",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Big Mek with Shokk Attack Gun", "Leader", "Big Mek", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Big Mek with Shokk Attack Gun", "M": "6\"", "T": "5", "SV": "4+", "W": "5", "LD": "7+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Shokk Attack Gun", "range": "60\"", "A": "D3+3", "BS": "5+", "S": "12", "AP": "-4", "D": "D6+1", "keywords": ["BLAST 1", "HEAVY"]}
+  ],
+  "melee": [
+    {"name": "Big Mek's Toolz", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Leader"],
+  "abilities": [
+    {"name": "Support Shokka", "summary": ""},
+    {"name": "More Dakka", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5a0a-1194-3fed-a785/big-mek-with-shokk-attack-gun"
+}

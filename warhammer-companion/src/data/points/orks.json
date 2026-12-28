@@ -1,0 +1,1940 @@
+{
+  "faction": "orks",
+  "version": "v1.7",
+  "source": "https://40k-rules.warhammer-community.com/en/orks",
+  "detachments": [
+    {
+      "id": "blitz-brigade",
+      "name": "Blitz Brigade",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "boss-boomer",
+          "name": "Boss Boomer",
+          "points": 10,
+          "upgrade": true
+        },
+        {
+          "id": "targetin-gizmos",
+          "name": "Targetin’ Gizmos",
+          "points": 35,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "brute-bosses",
+      "name": "Brute Bosses",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "blitzboss",
+          "name": "Blitzboss",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "brutal-but-kunnin",
+          "name": "Brutal But Kunnin’",
+          "points": 30,
+          "upgrade": false
+        },
+        {
+          "id": "da-gobshot-thunderbuss",
+          "name": "Da Gobshot Thunderbuss",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "morgogs-finkin-cap",
+          "name": "Morgog’s Finkin’ Cap",
+          "points": 50,
+          "upgrade": false
+        },
+        {
+          "id": "proper-killy",
+          "name": "Proper Killy",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "surly-as-a-squiggoth",
+          "name": "Surly as a Squiggoth",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "bully-boyz",
+      "name": "Bully Boyz",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "tellyporta-boss",
+          "name": "Tellyporta Boss",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "wimp-kickaz",
+          "name": "Wimp-kickaz",
+          "points": 15,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "da-big-hunt",
+      "name": "Da Big Hunt",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "glory-hog",
+          "name": "Glory Hog",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "it-came-from-da-drops",
+          "name": "It Came from da Drops",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "dread-mob",
+      "name": "Dread Mob",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "cybork-boosta",
+          "name": "Cybork Boosta",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "dreadherder",
+          "name": "Dreadherder",
+          "points": 30,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "flyboyz",
+      "name": "Flyboyz",
+      "dp": 1,
+      "dispositions": [
+        "Reconnaissance"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "flyboss",
+          "name": "Flyboss",
+          "points": 20,
+          "upgrade": true
+        },
+        {
+          "id": "impulsive-recon",
+          "name": "Impulsive Recon",
+          "points": 15,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "green-tide",
+      "name": "Green Tide",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "ardboyz",
+          "name": "'Ardboyz",
+          "points": 25,
+          "upgrade": true
+        },
+        {
+          "id": "ferocious-show-off",
+          "name": "Ferocious Show Off",
+          "points": 15,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "kult-of-speed",
+      "name": "Kult of Speed",
+      "dp": 1,
+      "dispositions": [
+        "Reconnaissance"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "competitive-streak",
+          "name": "Competitive Streak",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "smoky-gubbinz",
+          "name": "Smoky Gubbinz",
+          "points": 10,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "madcap-meks",
+      "name": "Madcap Meks",
+      "dp": 1,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "enhanced-runt-maw",
+          "name": "Enhanced Runt-maw",
+          "points": 10,
+          "upgrade": true
+        },
+        {
+          "id": "mekwaaagh-mastermind",
+          "name": "Mekwaaagh! Mastermind",
+          "points": 30,
+          "upgrade": false
+        },
+        {
+          "id": "temperamental-shokka",
+          "name": "Temperamental Shokka",
+          "points": 20,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "runt-swarm",
+      "name": "Runt Swarm",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "extra-sneaky",
+          "name": "Extra Sneaky",
+          "points": 10,
+          "upgrade": true
+        },
+        {
+          "id": "minefield-detail",
+          "name": "Minefield Detail",
+          "points": 10,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "shoota-boyz",
+      "name": "Shoota Boyz",
+      "dp": 1,
+      "dispositions": [
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "supa-glowy-fing",
+          "name": "Supa-glowy Fing",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "targetin-squigs",
+          "name": "Targetin' Squigs",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "taktikal-brigade",
+      "name": "Taktikal Brigade",
+      "dp": 1,
+      "dispositions": [
+        "Take and Hold"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "kill-kommanda",
+          "name": "Kill Kommanda",
+          "points": 20,
+          "upgrade": false,
+          "alsoLeads": [
+            "kommandos"
+          ]
+        },
+        {
+          "id": "throat-slittas",
+          "name": "Throat-slittas",
+          "points": 15,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "war-horde",
+      "name": "War Horde",
+      "dp": 3,
+      "dispositions": [
+        "Take and Hold",
+        "Purge the Foe"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "da-boss-is-watchin",
+          "name": "Da Boss is Watchin'",
+          "points": 25,
+          "upgrade": false
+        },
+        {
+          "id": "follow-me-ladz",
+          "name": "Follow Me Ladz",
+          "points": 20,
+          "upgrade": false
+        },
+        {
+          "id": "headwoppas-killchoppa",
+          "name": "Headwoppa’s Killchoppa",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "kunnin-but-brutal",
+          "name": "Kunnin’ But Brutal",
+          "points": 20,
+          "upgrade": false
+        }
+      ]
+    },
+    {
+      "id": "wreckas",
+      "name": "Wreckas",
+      "dp": 1,
+      "dispositions": [
+        "Priority Assets"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "kaptins-hat",
+          "name": "Kaptin's Hat",
+          "points": 35,
+          "upgrade": false,
+          "alsoLeads": [
+            "flash-gitz"
+          ]
+        },
+        {
+          "id": "supa-snazz-dakka",
+          "name": "Supa-snazz Dakka",
+          "points": 25,
+          "upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "wurrband",
+      "name": "Wurrband",
+      "dp": 1,
+      "dispositions": [
+        "Disruption"
+      ],
+      "unique": null,
+      "enhancements": [
+        {
+          "id": "da-krunch",
+          "name": "Da Krunch",
+          "points": 10,
+          "upgrade": false
+        },
+        {
+          "id": "eadbanger",
+          "name": "'Eadbanger",
+          "points": 15,
+          "upgrade": false
+        },
+        {
+          "id": "warphead",
+          "name": "Warphead",
+          "points": 25,
+          "upgrade": false
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "bannernob",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 25
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "boyz",
+        "nobz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "battlewagon",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 170
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 190
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "beastboss",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "beast-snagga-boyz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "beastboss-on-squigosaur",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 140
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 155
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "beast-snagga-boyz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 80
+            },
+            {
+              "models": 20,
+              "points": 160
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 90
+            },
+            {
+              "models": 20,
+              "points": 170
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "bigboss",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 50
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "boyz",
+        "breaka-boyz",
+        "nobz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "biged-bossbunka",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 135
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "big-mek",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 100
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "boyz",
+        "breaka-boyz",
+        "flash-gitz",
+        "lootas",
+        "mek-gunz",
+        "nobz",
+        "tankbustas"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "big-mek-dakkarig",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 190
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "big-mek-in-mega-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "meganobz",
+        "mek-gunz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "big-mek-with-shokk-attack-gun",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 110
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 125
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "boyz",
+        "lootas",
+        "mek-gunz",
+        "nobz",
+        "tankbustas"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "blitza-bommer",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "boss-snikrot",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "kommandos"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "boyz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 85
+            },
+            {
+              "models": 20,
+              "points": 170
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 95
+            },
+            {
+              "models": 20,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "breaka-boyz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 6,
+              "points": 110
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 6,
+              "points": 120
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "burna-bommer",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 125
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "dakkajet",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 125
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "deff-dread",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 130
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 140
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "deffkilla-wartrike",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "warbikers"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "deffkoptas",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 85
+            },
+            {
+              "models": 6,
+              "points": 170
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 95
+            },
+            {
+              "models": 6,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "flash-gitz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 110
+            },
+            {
+              "models": 10,
+              "points": 220
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 150
+            },
+            {
+              "models": 10,
+              "points": 260
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gargantuan-squiggoth",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 500
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 600
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "ghazghkull-thraka",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 290
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gorkanaut",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 305
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 335
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gretchin",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 45
+            },
+            {
+              "models": 20,
+              "points": 90
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "gunwagon",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 150
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "zzap-gun",
+          "name": "Zzap Gun",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "hunta-rig",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 185
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "killa-kans",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 130
+            },
+            {
+              "models": 6,
+              "points": 285
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 170
+            },
+            {
+              "models": 6,
+              "points": 325
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "kill-rig",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 185
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 205
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "kommandos",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 10,
+              "points": 115
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "meganobz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 2,
+              "points": 70
+            },
+            {
+              "models": 3,
+              "points": 105
+            },
+            {
+              "models": 5,
+              "points": 175
+            },
+            {
+              "models": 6,
+              "points": 210
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 2,
+              "points": 110
+            },
+            {
+              "models": 3,
+              "points": 145
+            },
+            {
+              "models": 5,
+              "points": 215
+            },
+            {
+              "models": 6,
+              "points": 250
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "twin-killsaws",
+          "name": "Twin Killsaws",
+          "points": 5
+        },
+        {
+          "id": "killsaw",
+          "name": "Killsaw",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "mek",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 65
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "boyz",
+        "flash-gitz",
+        "lootas",
+        "mek-gunz",
+        "nobz",
+        "tankbustas"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "mek-gunz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 55
+            },
+            {
+              "models": 2,
+              "points": 110
+            },
+            {
+              "models": 3,
+              "points": 165
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 65
+            },
+            {
+              "models": 2,
+              "points": 120
+            },
+            {
+              "models": 3,
+              "points": 175
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "morkanaut",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 325
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 355
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "mozrog-skragbad",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 170
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "nazdreg",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 175
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "meganobz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "nobz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 110
+            },
+            {
+              "models": 10,
+              "points": 220
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 130
+            },
+            {
+              "models": 10,
+              "points": 240
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": [
+        {
+          "id": "paired-krumpas",
+          "name": "Paired Krumpas",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "painboss",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 60
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "beast-snagga-boyz",
+        "squighog-boyz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "painboy",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 45
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "boyz",
+        "breaka-boyz",
+        "burna-boyz",
+        "flash-gitz",
+        "lootas",
+        "nobz",
+        "tankbustas"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "rukkatrukk-squigbuggies",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 85
+            },
+            {
+              "models": 2,
+              "points": 160
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "runtherd",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 10
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "gretchin"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "squighog-boyz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 4,
+              "points": 120
+            },
+            {
+              "models": 8,
+              "points": 240
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 4,
+              "points": 150
+            },
+            {
+              "models": 8,
+              "points": 270
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "stompa",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 1,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 700
+            }
+          ]
+        },
+        {
+          "from": 2,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 800
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "stormboyz",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 5,
+              "points": 65
+            },
+            {
+              "models": 10,
+              "points": 130
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "tankbustas",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 6,
+              "points": 170
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 6,
+              "points": 180
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "trukk",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 3,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            }
+          ]
+        },
+        {
+          "from": 4,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 80
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "warbikers",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 3,
+              "points": 75
+            },
+            {
+              "models": 6,
+              "points": 140
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "warboss",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 100
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "boyz",
+        "breaka-boyz",
+        "nobz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "warboss-in-mega-armour",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 115
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 130
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "meganobz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "warbuggies",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            },
+            {
+              "models": 2,
+              "points": 130
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "wartrakks",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 70
+            },
+            {
+              "models": 2,
+              "points": 130
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "wazbom-blastajet",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": 2,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 215
+            }
+          ]
+        },
+        {
+          "from": 3,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 235
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "wazdakka-gutsmek",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 200
+            }
+          ]
+        }
+      ],
+      "attaches": null,
+      "attachesTo": [],
+      "wargear": []
+    },
+    {
+      "id": "weirdboy",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 60
+            }
+          ]
+        }
+      ],
+      "attaches": "support",
+      "attachesTo": [
+        "beast-snagga-boyz",
+        "boyz"
+      ],
+      "wargear": []
+    },
+    {
+      "id": "zodgrod-wortsnagga",
+      "chapter": null,
+      "tiers": [
+        {
+          "from": 1,
+          "to": null,
+          "sizes": [
+            {
+              "models": 1,
+              "points": 50
+            }
+          ]
+        }
+      ],
+      "attaches": "leader",
+      "attachesTo": [
+        "gretchin"
+      ],
+      "wargear": []
+    }
+  ]
+}

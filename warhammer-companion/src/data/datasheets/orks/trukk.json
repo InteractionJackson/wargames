@@ -1,0 +1,28 @@
+{
+  "name": "Trukk",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Dedicated Transport",
+  "keywords": ["Dedicated Transport", "Vehicle", "Transport", "Trukk", "Frame", "Speed Freeks"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Trukk", "M": "12\"", "T": "8", "SV": "4+", "W": "10", "LD": "7+", "OC": "2", "invuln": "6+", "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Dual Big Shoota", "range": "36\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []}
+  ],
+  "melee": [
+    {"name": "Buzzsaw", "range": "Melee", "A": "2", "WS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1", "EXTRA ATTACKS"]},
+    {"name": "Grabbin' Klaw", "range": "Melee", "A": "2", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Spiked Ram", "range": "Melee", "A": "3", "WS": "3+", "S": "6", "AP": "0", "D": "1", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Firing Deck ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Pilin' Out", "summary": ""},
+    {"name": "Transport", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/4b64-6e46-f990-e5df/trukk"
+}

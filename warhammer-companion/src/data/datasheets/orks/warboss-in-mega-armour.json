@@ -1,0 +1,24 @@
+{
+  "name": "Warboss in Mega Armour",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Warboss in Mega Armour", "Mega Armour", "Warboss", "Leader"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Warboss in Mega Armour", "M": "5\"", "T": "7", "SV": "2+", "W": "7", "LD": "6+", "OC": "1", "invuln": "5+", "base": "50mm"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "4+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "’Uge Choppa", "range": "Melee", "A": "5", "WS": "2+", "S": "12", "AP": "-2", "D": "3", "keywords": ["CLEAVE 2"]}
+  ],
+  "coreAbilities": ["Da Boss", "Leader", "Waaagh!"],
+  "abilities": [
+    {"name": "Krushin' Impetus", "summary": ""},
+    {"name": "Intimidating Motivation (Once per battle round, per army)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5c34-a534-2c39-a073/warboss-in-mega-armour"
+}

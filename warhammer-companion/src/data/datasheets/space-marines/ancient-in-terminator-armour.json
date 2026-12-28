@@ -1,0 +1,24 @@
+{
+  "name": "Ancient in Terminator Armour",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Terminator", "Ancient", "Support"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Ancient in Terminator Armor", "M": "5\"", "T": "6", "SV": "2+", "W": "5", "LD": "6+", "OC": "2", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "5", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Support", "Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Never Shall the Standard Fall", "summary": ""},
+    {"name": "Raise the Banner", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/13b9-6251-7254-4b83/ancient-in-terminator-armour"
+}

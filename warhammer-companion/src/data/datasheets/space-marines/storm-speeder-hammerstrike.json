@@ -1,0 +1,25 @@
+{
+  "name": "Storm Speeder Hammerstrike",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Imperium", "Fly", "Vehicle", "Storm Speeder Hammerstrike", "Frame", "Speeder"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Storm Speeder Hammerstrike", "M": "14\"", "T": "9", "SV": "3+", "W": "11", "LD": "6+", "OC": "3", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Hammerstrike Missile Launcher", "range": "36\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": []},
+    {"name": "Krakstorm Grenade Launchers", "range": "18\"", "A": "2", "BS": "3+", "S": "9", "AP": "-1", "D": "2", "keywords": []},
+    {"name": "Melta Destroyer", "range": "18\"", "A": "3", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deep Strike", "Deadly Demise ?", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Hammerstrike", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/44fa-abe-61ee-c8ab/storm-speeder-hammerstrike"
+}

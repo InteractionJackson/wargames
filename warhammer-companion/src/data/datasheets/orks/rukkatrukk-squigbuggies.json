@@ -1,0 +1,24 @@
+{
+  "name": "Rukkatrukk Squigbuggies",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Rukkatrukk Squigbuggy", "Speed Freeks", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Rukkatrukk Squigbuggy", "M": "12\"", "T": "7", "SV": "4+", "W": "9", "LD": "7+", "OC": "3", "invuln": "6+", "base": "150x95mm"}
+  ],
+  "ranged": [
+    {"name": "Sawn-off Shotgun", "range": "12\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Squig Launchas", "range": "24\"", "A": "D6+6", "BS": "4+", "S": "5", "AP": "-1", "D": "2", "keywords": ["IGNORES COVER"]}
+  ],
+  "melee": [
+    {"name": "Saw Blades", "range": "Melee", "A": "4", "WS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Squig Barrage", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/29e4-80d1-2f8c-75db/rukkatrukk-squigbuggies"
+}

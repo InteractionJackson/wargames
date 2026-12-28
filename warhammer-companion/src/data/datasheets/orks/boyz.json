@@ -1,0 +1,39 @@
+{
+  "name": "Boyz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Battleline",
+  "keywords": ["Infantry", "Battleline", "Mob", "Boyz", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Nob", "M": "6\"", "T": "5", "SV": "5+", "W": "3", "LD": "7+", "OC": "2", "invuln": null, "base": "32mm"},
+    {"name": "Boy", "M": "6\"", "T": "5", "SV": "5+", "W": "1", "LD": "7+", "OC": "2", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Burna", "range": "12\"", "A": "3", "BS": "-", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]},
+    {"name": "Kombi-rokkit - Busta Rokkit", "range": "24\"", "A": "1", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Kombi-rokkit - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kombi-skorcha - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kombi-skorcha - Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]},
+    {"name": "Kustom Shoota", "range": "18\"", "A": "4", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"]}
+  ],
+  "melee": [
+    {"name": "Big Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "7", "AP": "-1", "D": "2", "keywords": ["CLEAVE 2"]},
+    {"name": "Choppa", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power Klaw", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Never Too Busy to Fight", "summary": ""},
+    {"name": "Ammo Runts (Once per battle, per unit)", "summary": ""},
+    {"name": "Tide of Muscle", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/187-93d6-1ac7-dbde/boyz"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Burna-bommer",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Fly", "Aircraft", "Burna-bommer", "Speed Freeks"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Burna-bommer", "M": "-", "T": "9", "SV": "3+", "W": "12", "LD": "7+", "OC": "-", "invuln": "6+", "base": "120x92mm"}
+  ],
+  "ranged": [
+    {"name": "Dual Big Shoota", "range": "36\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Dual Supa-shoota", "range": "36\"", "A": "8", "BS": "5+", "S": "6", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4", "SUSTAINED HITS 1"]},
+    {"name": "Skorcha Missile Rack", "range": "36\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 2", "IGNORES COVER"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Damaged", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Burna Bomb", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5436-293d-d31b-4f00/burna-bommer"
+}

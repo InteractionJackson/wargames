@@ -1,0 +1,31 @@
+{
+  "name": "Vanguard Veteran Squad with Jump Packs",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Vanguard Veteran Squad with Jump Packs", "Jump Pack", "Fly", "Explosives", "Tacticus"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Vanguard Veteran Sergeant with Jump Pack", "M": "12\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Vanguard Veterans with Jump Packs", "M": "12\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Vanguard Veterans with Jump Packs", "M": "12\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": "5+", "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Standard)", "range": "12\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol (Supercharge)", "range": "12\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Master-crafted Power Weapon", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power fist", "range": "Melee", "A": "3", "WS": "3+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Relic Blade", "range": "Melee", "A": "3", "WS": "3+", "S": "6", "AP": "-2", "D": "2", "keywords": ["CLEAVE 1", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Thunder Hammer", "range": "Melee", "A": "3", "WS": "4+", "S": "8", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Deep Strike"],
+  "abilities": [
+    {"name": "Vanguard Assault", "summary": ""},
+    {"name": "Combat Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/3f75-2c71-6fdb-6fc3/vanguard-veteran-squad-with-jump-packs"
+}

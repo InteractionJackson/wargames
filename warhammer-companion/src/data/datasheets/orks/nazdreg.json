@@ -1,0 +1,28 @@
+{
+  "name": "Nazdreg",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Epic Hero",
+  "keywords": ["Infantry", "Epic Hero", "Character", "Warboss", "Mega Armour", "Nazdreg", "Leader"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Nazdreg", "M": "5\"", "T": "7", "SV": "2+", "W": "8", "LD": "6+", "OC": "1", "invuln": "5+", "base": "60mm"}
+  ],
+  "ranged": [
+    {"name": "Kustom Blasta X - Gatler", "range": "24\"", "A": "6", "BS": "4+", "S": "9", "AP": "-2", "D": "3", "keywords": ["HAZARDOUS"]},
+    {"name": "Kustom Blasta X - Shoota", "range": "18\"", "A": "4", "BS": "4+", "S": "5", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Kustom Blasta X - Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Kustom Blasta X", "range": "Melee", "A": "6", "WS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLEAVE 1", "EXTRA ATTACKS"]},
+    {"name": "Moonchewa", "range": "Melee", "A": "5", "WS": "2+", "S": "12", "AP": "-2", "D": "3", "keywords": ["CLEAVE 1", "TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Waaagh!", "Leader", "Da Boss", "Deep Strike"],
+  "abilities": [
+    {"name": "Nazdreg's Know-wotz", "summary": ""},
+    {"name": "Supreme Kunnin' (Once per phase, per army)", "summary": ""},
+    {"name": "Intimidating Motivation (Once per battle round, per army)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/a72a-b541-0ed2-39e9/nazdreg"
+}

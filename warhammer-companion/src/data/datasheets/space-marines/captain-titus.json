@@ -1,0 +1,26 @@
+{
+  "name": "Captain Titus",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Titus", "Infantry", "Character", "Epic Hero", "Imperium", "Tacticus", "Captain", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes", "Ultramarines"],
+  "models": [
+    {"name": "Captain Titus", "M": "6\"", "T": "5", "SV": "3+", "W": "6", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Master-crafted Bolter", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "HEAVY", "RAPID FIRE 1"]}
+  ],
+  "melee": [
+    {"name": "Master-crafted Chainsword", "range": "Melee", "A": "8", "WS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ANTI-non-MONSTER/VEHICLE 2+"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Feel No Pain 5+", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Press the Attack", "summary": ""},
+    {"name": "Honour of Ultramar", "summary": ""},
+    {"name": "Righteous Fury", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/69f6-bff7-d28a-e0c3/captain-titus"
+}

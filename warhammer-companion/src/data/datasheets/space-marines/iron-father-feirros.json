@@ -1,0 +1,27 @@
+{
+  "name": "Iron Father Feirros",
+  "faction": "space-marines",
+  "chapter": "Iron Hands",
+  "role": "Epic Hero",
+  "keywords": ["Character", "Epic Hero", "Infantry", "Imperium", "Gravis", "Iron Father Ferrios", "Leader"],
+  "factionKeywords": ["Adeptus Astartes", "Iron Hands"],
+  "models": [
+    {"name": "Iron Father Feirros", "M": "5\"", "T": "6", "SV": "2+", "W": "6", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Gorgon's Wrath", "range": "36\"", "A": "3", "BS": "2+", "S": "6", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 2"]}
+  ],
+  "melee": [
+    {"name": "Harrowhand", "range": "Melee", "A": "6", "WS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Medusan Manipuli", "range": "Melee", "A": "2", "WS": "3+", "S": "10", "AP": "-2", "D": "3", "keywords": ["EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Feel No Pain 5+", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Rites of Tempering", "summary": ""},
+    {"name": "Iron Father", "summary": ""},
+    {"name": "Master of the Forge", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---iron-hands/545-17a0-487d-d535/iron-father-feirros"
+}

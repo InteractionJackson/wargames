@@ -1,0 +1,24 @@
+{
+  "name": "Aethon Shaan",
+  "faction": "space-marines",
+  "chapter": "Raven Guard",
+  "role": "Epic Hero",
+  "keywords": ["Character", "Epic Hero", "Infantry", "Fly", "Jump Pack", "Imperium", "Tacticus", "Chapter Master", "Aethon Shaan", "Leader", "Explosives", "Smoke"],
+  "factionKeywords": ["Adeptus Astartes", "Raven Guard"],
+  "models": [
+    {"name": "Aethon Shaan", "M": "14\"", "T": "5", "SV": "3+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Claws of Severax", "range": "Melee", "A": "7", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": ["SUSTAINED HITS 2: non-MONSTER/VEHICLE", "TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Combat Doctrines", "Stealth", "Lone Operative", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Master of Shadows", "summary": ""},
+    {"name": "Blackwing Mantle", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---raven-guard/5519-9de6-e650-d2c7/aethon-shaan"
+}

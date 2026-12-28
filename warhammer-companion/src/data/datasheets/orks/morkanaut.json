@@ -1,0 +1,29 @@
+{
+  "name": "Morkanaut",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Titanic", "Towering", "Transport", "Walker", "Morkanaut"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Morkanaut", "M": "9\"", "T": "12", "SV": "2+", "W": "20", "LD": "7+", "OC": "8", "invuln": "5+", "base": "170x109mm"}
+  ],
+  "ranged": [
+    {"name": "Dual Big Shoota", "range": "36\"", "A": "6", "BS": "4+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Kustom Mega-blasta", "range": "24\"", "A": "3", "BS": "4+", "S": "9", "AP": "-2", "D": "3", "keywords": ["HAZARDOUS"]},
+    {"name": "Kustom Mega-zappa", "range": "36\"", "A": "3", "BS": "4+", "S": "12", "AP": "-2", "D": "4", "keywords": ["BLAST 1", "HAZARDOUS"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "4+", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": []}
+  ],
+  "melee": [
+    {"name": "Klaw of Mork", "range": "Melee", "A": "5", "WS": "3+", "S": "18", "AP": "-3", "D": "6", "keywords": ["CLEAVE 2"]}
+  ],
+  "coreAbilities": ["Damaged", "Super-Heavy Walker", "Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Big an’ Shooty", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Gut Hatch", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/5267-f96c-4491-eebe/morkanaut"
+}

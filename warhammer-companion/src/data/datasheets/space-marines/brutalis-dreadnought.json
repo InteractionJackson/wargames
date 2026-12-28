@@ -1,0 +1,27 @@
+{
+  "name": "Brutalis Dreadnought",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Brutalis Dreadnought", "Imperium", "Dreadnought"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Brutalis Dreadnought", "M": "10\"", "T": "10", "SV": "2+", "W": "12", "LD": "6+", "OC": "4", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt Rifles", "range": "24\"", "A": "4", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["TWIN-LINKED"]},
+    {"name": "Twin Icarus ironhail heavy stubber", "range": "36\"", "A": "3", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["ANTI-FLY 3+", "RAPID FIRE 3", "TWIN-LINKED"]},
+    {"name": "Twin heavy bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1", "TWIN-LINKED"]},
+    {"name": "Twin multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Brutalis Fists", "range": "Melee", "A": "6", "WS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": ["TWIN-LINKED"]},
+    {"name": "Brutalis Talons", "range": "Melee", "A": "8", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": ["CLEAVE 2", "SUSTAINED HITS 1: non-MONSTER/VEHICLE", "TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Brutalis Charge", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/f6b9-71b1-297a-c13a/brutalis-dreadnought"
+}

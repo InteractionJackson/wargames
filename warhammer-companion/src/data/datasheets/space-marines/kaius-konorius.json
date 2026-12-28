@@ -1,0 +1,25 @@
+{
+  "name": "Kaius Konorius",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Explosives", "Infantry", "Character", "Support", "Tacticus"],
+  "factionKeywords": ["Adeptus Astartes", "Ultramarines"],
+  "models": [
+    {"name": "Kaius Konorius", "M": "6\"", "T": "5", "SV": "2+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "-"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Severance and Rebuke - Strike", "range": "Melee", "A": "5", "WS": "2+", "S": "10", "AP": "-3", "D": "3", "keywords": ["PRECISION"]},
+    {"name": "Severance and Rebuke - Sweep", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-3", "D": "2", "keywords": ["CLEAVE 2"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Support"],
+  "abilities": [
+    {"name": "Veteran Bodyguard", "summary": ""},
+    {"name": "Calgar’s Champion", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/ba2d-0015-b7d1-2f60/kaius-konorius"
+}

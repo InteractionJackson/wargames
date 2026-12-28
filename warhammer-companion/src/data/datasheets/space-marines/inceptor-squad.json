@@ -1,0 +1,27 @@
+{
+  "name": "Inceptor Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Fly", "Jump Pack", "Imperium", "Gravis", "Inceptor Squad"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Inceptor Squad", "M": "10\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Inceptor Sergeant", "M": "10\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Assault Bolters", "range": "18\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "CLOSE-QUARTERS", "SUSTAINED HITS 2", "TWIN-LINKED"]},
+    {"name": "Plasma Exterminators - Standard", "range": "18\"", "A": "2", "BS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": ["ASSAULT", "CLOSE-QUARTERS", "TWIN-LINKED"]},
+    {"name": "Plasma Exterminators - Supercharge", "range": "18\"", "A": "2", "BS": "3+", "S": "8", "AP": "-3", "D": "3", "keywords": ["ASSAULT", "CLOSE-QUARTERS", "HAZARDOUS", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Meteoric Descent", "summary": ""},
+    {"name": "Parabolic Jetleap", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/28ff-a147-b488-2411/inceptor-squad"
+}

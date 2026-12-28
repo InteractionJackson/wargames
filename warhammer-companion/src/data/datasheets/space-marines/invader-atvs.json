@@ -1,0 +1,26 @@
+{
+  "name": "Invader ATVs",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Mounted", "Vehicle", "Imperium", "Invader ATV"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Invader ATV", "M": "10\"", "T": "6", "SV": "3+", "W": "8", "LD": "6+", "OC": "2", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Onslaught gatling cannon", "range": "24\"", "A": "8", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE"]},
+    {"name": "Twin Bolt Rifle", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "RAPID FIRE 2", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": [],
+  "abilities": [
+    {"name": "Aggressive Reconnaissance", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/8b71-580f-ad19-83d7/invader-atvs"
+}

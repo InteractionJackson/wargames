@@ -1,0 +1,27 @@
+{
+  "name": "Weirdboy",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Weirdboy", "Character", "Infantry", "Psyker", "Support"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Weirdboy", "M": "6\"", "T": "5", "SV": "5+", "W": "4", "LD": "7+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Power Vomit", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-3", "D": "2", "keywords": ["BLAST 1", "HAZARDOUS", "PSYCHIC", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Copper Staff", "range": "Melee", "A": "3", "WS": "3+", "S": "8", "AP": "-1", "D": "2", "keywords": ["PSYCHIC"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Unstable Energies", "Support", "Waaagh!"],
+  "abilities": [
+    {"name": "Da Jump (psychic level 1, once per army, per battle round)", "summary": ""},
+    {"name": "Waaagh! Energy (psyker level 1)", "summary": ""},
+    {"name": "Warpath (psychic level 1)", "summary": ""},
+    {"name": "Roar of Mork (psychic level 1)", "summary": ""},
+    {"name": "Visions of Violence (psychic level 1)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/fe9e-86a2-ca17-27f1/weirdboy"
+}

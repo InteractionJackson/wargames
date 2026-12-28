@@ -1,0 +1,25 @@
+{
+  "name": "Techmarine",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Tacticus", "Techmarine", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Techmarine", "M": "6\"", "T": "5", "SV": "2+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Forge Bolter", "range": "24\"", "A": "3", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["SUSTAINED HITS 1"]},
+    {"name": "Grav-pistol", "range": "12\"", "A": "2", "BS": "2+", "S": "2", "AP": "-1", "D": "3", "keywords": ["ANTI-VEHICLE 2+", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Omnissian Power Axe and Servo-arm", "range": "Melee", "A": "5", "WS": "3+", "S": "6", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Techmarine", "summary": ""},
+    {"name": "Blessing of the Omnissiah", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/c7ef-84b1-fdf5-c5a8/techmarine"
+}

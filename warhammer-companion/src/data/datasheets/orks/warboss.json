@@ -1,0 +1,30 @@
+{
+  "name": "Warboss",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Warboss", "Character", "Infantry", "Grenades", "Leader"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Warboss", "M": "6\"", "T": "6", "SV": "4+", "W": "6", "LD": "6+", "OC": "1", "invuln": "5+", "base": "50mm"}
+  ],
+  "ranged": [
+    {"name": "Kombi-rokkit - Busta Rokkit", "range": "24\"", "A": "1", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Kombi-rokkit - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kombi-skorcha - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kombi-skorcha - Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]},
+    {"name": "Kustom Shoota", "range": "18\"", "A": "4", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Kustom Choppa", "range": "Melee", "A": "6", "WS": "2+", "S": "7", "AP": "-2", "D": "2", "keywords": ["CLEAVE 2"]},
+    {"name": "Power Klaw", "range": "Melee", "A": "6", "WS": "2+", "S": "12", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Da Boss", "Leader", "Waaagh!"],
+  "abilities": [
+    {"name": "Might is Right", "summary": ""},
+    {"name": "Boss' Ammo Runt (Once per battle, per unit)", "summary": ""},
+    {"name": "Intimidating Motivation (Once per battle round, per army)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/9189-6889-492c-a43e/warboss"
+}

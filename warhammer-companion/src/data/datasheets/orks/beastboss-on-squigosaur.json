@@ -1,0 +1,28 @@
+{
+  "name": "Beastboss on Squigosaur",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Beast Snagga", "Beastboss on Squigosaur", "Warboss", "Monster"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Beastboss on Squigosaur", "M": "10\"", "T": "9", "SV": "3+", "W": "10", "LD": "6+", "OC": "3", "invuln": "5+", "base": "80mm"}
+  ],
+  "ranged": [
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Thump Gun", "range": "18\"", "A": "3", "BS": "5+", "S": "6", "AP": "0", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]}
+  ],
+  "melee": [
+    {"name": "Beastchoppa - Hunter (Hunter: MONSTER/VEHICLE)", "range": "Melee", "A": "6", "WS": "2+", "S": "12", "AP": "-2", "D": "D6", "keywords": []},
+    {"name": "Beastchoppa - Standard", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": ["CLEAVE 1"]},
+    {"name": "Squigosaur’s jaws", "range": "Melee", "A": "3", "WS": "3+", "S": "7", "AP": "-2", "D": "3", "keywords": ["ANTI-MONSTER/VEHICLE 3+", "EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Da Boss", "Waaagh!", "Feel No Pain 5+"],
+  "abilities": [
+    {"name": "Thundering Stampede (Aura)", "summary": ""},
+    {"name": "Boss of da Hunt", "summary": ""},
+    {"name": "Keep Huntin'! (Once per battle round, per army)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/bd8-4180-6880-1f45/beastboss-on-squigosaur"
+}

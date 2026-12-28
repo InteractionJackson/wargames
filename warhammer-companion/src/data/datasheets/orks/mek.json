@@ -1,0 +1,24 @@
+{
+  "name": "Mek",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Mek", "Explosives", "Support"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Mek", "M": "6\"", "T": "5", "SV": "5+", "W": "4", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Kustom Mega-slugga", "range": "12\"", "A": "3", "BS": "4+", "S": "8", "AP": "-2", "D": "3", "keywords": ["CLOSE-QUARTERS", "HAZARDOUS"]}
+  ],
+  "melee": [
+    {"name": "Mek's Toolz", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!", "Support"],
+  "abilities": [
+    {"name": "Clever Know-wotz", "summary": ""},
+    {"name": "Kustom Dakka", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/3ec6-40d0-f2d2-814b/mek"
+}

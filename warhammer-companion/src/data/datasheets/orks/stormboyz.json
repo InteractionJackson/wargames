@@ -1,0 +1,27 @@
+{
+  "name": "Stormboyz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Jump Pack", "Fly", "Stormboyz", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Stormboy", "M": "12\"", "T": "5", "SV": "5+", "W": "1", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Nob", "M": "12\"", "T": "5", "SV": "5+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "LETHAL HITS: non-MONSTER/VEHICLE"], "usedBy": ["Stormboy"]},
+    {"name": "Slugga", "range": "12\"", "A": "1", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS"], "usedBy": ["Nob"]}
+  ],
+  "melee": [
+    {"name": "Choppa", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power Klaw", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Deep Strike", "Waaagh!"],
+  "abilities": [
+    {"name": "Rokkit Charge", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/c3c8-5dc4-bb03-3687/stormboyz"
+}

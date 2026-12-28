@@ -1,0 +1,28 @@
+{
+  "name": "Hunta Rig",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Monster",
+  "keywords": ["Transport", "Beast Snagga", "Hunta Rig", "Monster", "Wagon"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Hunta Rig", "M": "10\"", "T": "10", "SV": "3+", "W": "16", "LD": "7+", "OC": "5", "invuln": "6+", "base": "170x109mm"}
+  ],
+  "ranged": [
+    {"name": "Stikka Kannon", "range": "12\"", "A": "1", "BS": "5+", "S": "12", "AP": "-2", "D": "3", "keywords": ["ANTI-MONSTER/VEHICLE 2+"]},
+    {"name": "’Eavy Lobba", "range": "48\"", "A": "3", "BS": "5+", "S": "6", "AP": "0", "D": "2", "keywords": ["BLAST 2", "INDIRECT FIRE"]}
+  ],
+  "melee": [
+    {"name": "Butcha Boyz", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]},
+    {"name": "Savage Horns and Hooves", "range": "Melee", "A": "4", "WS": "4+", "S": "8", "AP": "-1", "D": "3", "keywords": ["EXTRA ATTACKS", "LANCE"]},
+    {"name": "Saw Blades", "range": "Melee", "A": "6", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": ["CLEAVE 1", "EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Damaged", "Feel No Pain 5+", "Firing Deck ?", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Tramplasquig Charge", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Fully Loaded Butchery", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/6c3-44bd-6ba4-5348/hunta-rig"
+}

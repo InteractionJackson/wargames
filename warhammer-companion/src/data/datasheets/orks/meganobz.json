@@ -1,0 +1,30 @@
+{
+  "name": "Meganobz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Meganobz", "Mega Armour", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Meganob", "M": "5\"", "T": "6", "SV": "2+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Kombi-weapon - Kill Shot", "range": "24\"", "A": "1", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Kombi-weapon - Point Blank", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]},
+    {"name": "Kombi-weapon - Shoota", "range": "18\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 1"]},
+    {"name": "Kustom Shoota - Aimed", "range": "18\"", "A": "4", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Kustom Shoota - Point Blank", "range": "6\"", "A": "D3+3", "BS": "-", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Killsaw", "range": "Melee", "A": "3", "WS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Power Klaw", "range": "Melee", "A": "3", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Twin Killsaw", "range": "Melee", "A": "3", "WS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": ["TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Krumpin’ Time", "summary": ""},
+    {"name": "Arrogant Invulnerability", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/adb5-432-b3e1-6952/meganobz"
+}

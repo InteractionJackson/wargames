@@ -1,0 +1,31 @@
+{
+  "name": "Scout Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Smoke", "Scout Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Scout Sergeant", "M": "6\"", "T": "4", "SV": "4+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "28.5mm"},
+    {"name": "Scout Squad", "M": "6\"", "T": "4", "SV": "4+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "28.5mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Boltgun", "range": "24\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 1"]},
+    {"name": "Heavy Bolter", "range": "36\"", "A": "3", "BS": "4+", "S": "5", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 2", "SUSTAINED HITS 1"]},
+    {"name": "Missile Launcher - Frag", "range": "48\"", "A": "4", "BS": "4+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "HEAVY"]},
+    {"name": "Missile Launcher - Krak", "range": "48\"", "A": "1", "BS": "4+", "S": "10", "AP": "-2", "D": "D3+3", "keywords": []},
+    {"name": "Shotgun", "range": "18\"", "A": "2", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "BLAST 1"]},
+    {"name": "Sniper Rifle", "range": "36\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["HEAVY", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "Chainsword", "range": "Melee", "A": "4", "WS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Combat Knife", "range": "Melee", "A": "3", "WS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Scouts 6\"", "Infiltrators", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Flexible Asset", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/3c0a-10a9-8f84-26a3/scout-squad"
+}

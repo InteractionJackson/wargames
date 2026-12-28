@@ -1,0 +1,25 @@
+{
+  "name": "Lieutenant in Phobos Armour",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Imperium", "Phobos", "Lieutenant", "Support", "Explosives", "Smoke"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Lieutenant in Phobos Armor", "M": "8\"", "T": "4", "SV": "3+", "W": "4", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Master-crafted Bolt Carbine", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Special-issue Bolt Pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": ["CLOSE-QUARTERS", "PRECISION"]}
+  ],
+  "melee": [
+    {"name": "Monomolecular Combat Blades", "range": "Melee", "A": "6", "WS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["PRECISION", "SUSTAINED HITS 1"]}
+  ],
+  "coreAbilities": ["Infiltrators", "Scouts 6\"", "Deep Strike", "Support", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Tactical Precision", "summary": ""},
+    {"name": "Demi-company Commander", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/7916-7982-2101-bc03/lieutenant-in-phobos-armour"
+}

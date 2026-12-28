@@ -1,0 +1,25 @@
+{
+  "name": "Chaplain on Bike",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Mounted", "Imperium", "Chaplain", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Chaplain on Bike", "M": "12\"", "T": "6", "SV": "3+", "W": "5", "LD": "5+", "OC": "2", "invuln": "4+", "base": "90x52.5mm"}
+  ],
+  "ranged": [
+    {"name": "Absolvor bolt pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Twin bolt rifle", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Crozius arcanum", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-1", "D": "2", "keywords": ["CLEAVE 1"]}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Catechism of Fire", "summary": ""},
+    {"name": "Litany of Hate", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/618c-29ed-bec5-bd81/chaplain-on-bike"
+}

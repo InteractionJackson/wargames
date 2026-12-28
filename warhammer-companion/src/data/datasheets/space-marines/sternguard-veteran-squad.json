@@ -1,0 +1,32 @@
+{
+  "name": "Sternguard Veteran Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Tacticus", "Sternguard Veteran Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Sternguard Veteran Sergeant", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Sternguard Veteran Squad", "M": "6\"", "T": "5", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Artificer Firearm - Damnatus", "range": "12\"", "A": "1", "BS": "3+", "S": "9", "AP": "-3", "D": "D3+2", "keywords": ["ASSAULT", "MELTA 2"]},
+    {"name": "Artificer Firearm - Infernus", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["ASSAULT", "RAPID FIRE 2"]},
+    {"name": "Artificer Firearm - Purgatus", "range": "24\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Heavy Bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 2", "SUSTAINED HITS 1"]},
+    {"name": "Pyrecannon", "range": "12\"", "A": "4", "BS": "-", "S": "6", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []},
+    {"name": "Chainsword", "range": "Melee", "A": "5", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Power fist", "range": "Melee", "A": "4", "WS": "3+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power weapon", "range": "Melee", "A": "5", "WS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Sternguard Focus", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/bc4e-8331-8179-255b/sternguard-veteran-squad"
+}

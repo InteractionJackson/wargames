@@ -1,0 +1,30 @@
+{
+  "name": "Captain",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Captain", "Imperium", "Tacticus", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Captain", "M": "6\"", "T": "5", "SV": "3+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Master-crafted bolter", "range": "24\"", "A": "2", "BS": "2+", "S": "5", "AP": "-1", "D": "2", "keywords": ["ASSAULT", "RAPID FIRE 1"]},
+    {"name": "Neo-volkite Pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "5", "AP": "0", "D": "2", "keywords": ["DEVASTATING WOUNDS", "PISTOL"]},
+    {"name": "Plasma pistol - standard", "range": "12\"", "A": "1", "BS": "2+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol - supercharge", "range": "12\"", "A": "1", "BS": "2+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Master-crafted power weapon", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power fist", "range": "Melee", "A": "5", "WS": "2+", "S": "8", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Finest Hour", "summary": ""},
+    {"name": "Strategic Acumen", "summary": ""},
+    {"name": "Relic Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/91e3-a419-8c58-98f5/captain"
+}

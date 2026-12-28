@@ -1,0 +1,25 @@
+{
+  "name": "Storm Speeder Hailstrike",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Fly", "Imperium", "Storm Speeder Hailstrike", "Frame", "Speeder"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Storm Speeder Hailstrike", "M": "14\"", "T": "9", "SV": "3+", "W": "11", "LD": "6+", "OC": "3", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Fragstorm Grenade Launchers", "range": "18\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Ironhail Heavy Stubber Array", "range": "36\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["IGNORES COVER", "RAPID FIRE 6"]},
+    {"name": "Onslaught gatling cannon", "range": "24\"", "A": "8", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["DEVASTATING WOUNDS: non-MONSTER/VEHICLE"]}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deep Strike", "Deadly Demise ?", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Hailstrike", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/5cba-2616-bbb4-771d/storm-speeder-hailstrike"
+}

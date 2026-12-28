@@ -1,0 +1,26 @@
+{
+  "name": "Heavy Intercessor Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Battleline",
+  "keywords": ["Infantry", "Battleline", "Imperium", "Gravis", "Heavy Intercessor Squad", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Heavy Intercessor Sergeant", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "2", "invuln": null, "base": "40mm"},
+    {"name": "Heavy intercessor Squad", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "2", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Heavy Bolt Rifle", "range": "30\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 1"]},
+    {"name": "Heavy Bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["HEAVY", "RAPID FIRE 2", "SUSTAINED HITS 1"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Unyielding in the Face of the Foe", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/44a8-9703-5aed-64f/heavy-intercessor-squad"
+}

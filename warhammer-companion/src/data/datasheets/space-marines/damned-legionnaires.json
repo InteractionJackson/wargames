@@ -1,0 +1,34 @@
+{
+  "name": "Damned Legionnaires",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Grenades", "Imperium", "Damned Legionaires", "Retinue"],
+  "factionKeywords": ["Agents of the Imperium"],
+  "models": [
+    {"name": "Damned Legionnaires", "M": "6\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": "4+", "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "4", "AP": "0", "D": "1", "keywords": ["IGNORES COVER", "PISTOL"]},
+    {"name": "Boltgun", "range": "24\"", "A": "1", "BS": "3+", "S": "4", "AP": "0", "D": "1", "keywords": ["RAPID FIRE 1"]},
+    {"name": "Flamer", "range": "12\"", "A": "D6", "BS": "-", "S": "4", "AP": "0", "D": "1", "keywords": ["IGNORES COVER", "TORRENT"]},
+    {"name": "Heavy flamer", "range": "12\"", "A": "D6", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["IGNORES COVER", "TORRENT"]},
+    {"name": "Meltagun", "range": "12\"", "A": "1", "BS": "3+", "S": "9", "AP": "-4", "D": "D6", "keywords": ["MELTA 2"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "4+", "S": "9", "AP": "-4", "D": "D6", "keywords": ["HEAVY", "MELTA 2"]},
+    {"name": "Plasma gun - standard", "range": "24\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["RAPID FIRE 1"]},
+    {"name": "Plasma gun - supercharge", "range": "24\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "RAPID FIRE 1"]},
+    {"name": "Plasma pistol - standard", "range": "12\"", "A": "1", "BS": "3+", "S": "7", "AP": "-2", "D": "1", "keywords": ["PISTOL"]},
+    {"name": "Plasma pistol - supercharge", "range": "12\"", "A": "1", "BS": "3+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "PISTOL"]}
+  ],
+  "melee": [
+    {"name": "Astartes chainsword", "range": "Melee", "A": "5", "WS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Close combat weapon", "range": "Melee", "A": "3", "WS": "3+", "S": "4", "AP": "0", "D": "1", "keywords": []},
+    {"name": "Power weapon", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Assigned Agents", "Deep Strike"],
+  "abilities": [
+    {"name": "Grim Spectres", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---agents-of-the-imperium/de04-7058-de9d-d8b8/damned-legionnaires-%5Blegends%5D"
+}

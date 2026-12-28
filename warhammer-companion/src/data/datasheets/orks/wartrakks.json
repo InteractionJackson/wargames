@@ -1,0 +1,25 @@
+{
+  "name": "Wartrakks",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Mounted",
+  "keywords": ["Mounted", "Speed Freeks", "Wartrakks"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Wartrakks", "M": "12\"", "T": "6", "SV": "4+", "W": "7", "LD": "7+", "OC": "3", "invuln": "6+", "base": "105x70mm"}
+  ],
+  "ranged": [
+    {"name": "Kustom Shoota", "range": "18\"", "A": "4", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]},
+    {"name": "Multi-busta Launcha", "range": "24\"", "A": "D3+3", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []}
+  ],
+  "melee": [
+    {"name": "Kustom Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Speednob Support", "summary": ""},
+    {"name": "Bust 'Em", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/ecf3-eb15-5d42-173d/wartrakks"
+}

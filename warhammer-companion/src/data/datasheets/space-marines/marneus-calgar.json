@@ -1,0 +1,28 @@
+{
+  "name": "Marneus Calgar",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Imperium", "Infantry", "Epic Hero"],
+  "factionKeywords": [],
+  "models": [
+    {"name": "Marneus Calgar", "M": "6\"", "T": "6", "SV": "2+", "W": "6", "LD": "6+", "OC": "1", "invuln": null, "base": "50mm"},
+    {"name": "Victrix Honour Guard", "M": "6\"", "T": "4", "SV": "2+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Gauntlets of Ultramar", "range": "18\"", "A": "4", "BS": "2+", "S": "4", "AP": "-1", "D": "2", "keywords": ["PISTOL", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Gauntlets of Ultramar", "range": "Melee", "A": "6", "WS": "2+", "S": "8", "AP": "-3", "D": "3", "keywords": ["TWIN-LINKED"]},
+    {"name": "Victrix Power Sword", "range": "Melee", "A": "5", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Leader", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Inspiring Leader", "summary": ""},
+    {"name": "Master Tactician", "summary": ""},
+    {"name": "Honour Guard of Macragge", "summary": ""},
+    {"name": "Invulnerable Save", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/388d-198a-29f-d03e/marneus-calgar"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Wazdakka Gutsmek",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Epic Hero",
+  "keywords": ["Epic Hero", "Character", "Wazdakka Gutsmek", "Mounted", "Vehicle", "Speed Freeks", "Smoke"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Wazdakka Gutsmek", "M": "14\"", "T": "8", "SV": "3+", "W": "10", "LD": "6+", "OC": "3", "invuln": "4+", "base": "120x92mm"}
+  ],
+  "ranged": [
+    {"name": "Grabba Dragga", "range": "12\"", "A": "1", "BS": "2+", "S": "10", "AP": "-2", "D": "3", "keywords": ["ASSAULT", "PRECISION"]},
+    {"name": "Psyko-gatler", "range": "24\"", "A": "12", "BS": "4+", "S": "6", "AP": "-2", "D": "2", "keywords": ["ASSAULT", "LETHAL HITS: non-MONSTER/VEHICLE", "SUSTAINED HITS 1"]}
+  ],
+  "melee": [
+    {"name": "Fixit's Wrench", "range": "Melee", "A": "1", "WS": "4+", "S": "3", "AP": "0", "D": "1", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Grabba Dragga", "range": "Melee", "A": "6", "WS": "2+", "S": "10", "AP": "-2", "D": "3", "keywords": ["CLEAVE 2", "LANCE"]},
+    {"name": "Speeding Bulk and Flaming Exhaust", "range": "Melee", "A": "3", "WS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLEAVE 1", "EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Deep Strike", "Lone Operative", "Waaagh!"],
+  "abilities": [
+    {"name": "Turbo Engine", "summary": ""},
+    {"name": "Pulse Jet", "summary": ""},
+    {"name": "Shokk Attack Engine", "summary": ""},
+    {"name": "Full Throttle", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/9f96-0177-abbe-926e/wazdakka-gutsmek"
+}

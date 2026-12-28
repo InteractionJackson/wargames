@@ -1,0 +1,29 @@
+{
+  "name": "Breaka Boyz",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Breaka Boyz", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Breaka Boy", "M": "6\"", "T": "5", "SV": "4+", "W": "2", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"},
+    {"name": "Nob", "M": "6\"", "T": "5", "SV": "4+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Rokkit pistol", "range": "12\"", "A": "1", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Knucklebustas", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["ANTI-MONSTER/VEHICLE 4+"]},
+    {"name": "Smash Hammer - Hunter (Hunter: MONSTER/VEHICLE)", "range": "Melee", "A": "3", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Smash Hammer - Standard", "range": "Melee", "A": "3", "WS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Tankhammer", "range": "Melee", "A": "3", "WS": "4+", "S": "12", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS", "HAZARDOUS"]}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Trophy Hunters", "summary": ""},
+    {"name": "Bomb Squig (Once per turn, twice per battle, per unit)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/16f3-7b41-33dc-02c3/breaka-boyz"
+}

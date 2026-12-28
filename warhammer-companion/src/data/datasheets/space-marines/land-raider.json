@@ -1,0 +1,29 @@
+{
+  "name": "Land Raider",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Smoke", "Imperium", "Land Raider", "Transport", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Land Raider", "M": "10\"", "T": "12", "SV": "2+", "W": "16", "LD": "6+", "OC": "5", "invuln": null, "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Godhammer Lascannon", "range": "48\"", "A": "2", "BS": "3+", "S": "12", "AP": "-3", "D": "D3+3", "keywords": []},
+    {"name": "Hunter-killer missile", "range": "48\"", "A": "1", "BS": "2+", "S": "14", "AP": "-3", "D": "D3+3", "keywords": ["ONE SHOT"]},
+    {"name": "Multi-melta", "range": "18\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+2", "keywords": ["MELTA 3"]},
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]},
+    {"name": "Twin heavy bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1", "TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Armoured Tracks", "range": "Melee", "A": "6", "WS": "4+", "S": "8", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Transport", "summary": ""},
+    {"name": "Power of the Machine Spirit", "summary": ""},
+    {"name": "Assault Ramp", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/8c40-7f05-28ff-5e1a/land-raider"
+}

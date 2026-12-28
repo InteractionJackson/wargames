@@ -1,0 +1,27 @@
+{
+  "name": "Cato Sicarius",
+  "faction": "space-marines",
+  "chapter": "Ultramarines",
+  "role": "Epic Hero",
+  "keywords": ["Character", "Epic Hero", "Infantry", "Captain", "Imperium", "Tacticus", "Sicarius", "Cato", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes", "Ultramarines"],
+  "models": [
+    {"name": "Cato Sicarius", "M": "6\"", "T": "5", "SV": "2+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Artisan Plasma Pistol", "range": "12\"", "A": "1", "BS": "2+", "S": "8", "AP": "-3", "D": "2", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Talassarian Tempest Blade - Coup de Grace", "range": "Melee", "A": "7", "WS": "2+", "S": "5", "AP": "-2", "D": "2", "keywords": ["PRECISION"]},
+    {"name": "Talassarian Tempest Blade - Strike", "range": "Melee", "A": "5", "WS": "2+", "S": "6", "AP": "-3", "D": "3", "keywords": ["DEVASTATING WOUNDS"]},
+    {"name": "Talassarian Tempest Blade - Sweep", "range": "Melee", "A": "9", "WS": "2+", "S": "5", "AP": "-2", "D": "1", "keywords": ["SUSTAINED HITS 1"]}
+  ],
+  "coreAbilities": ["Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Knight Champion of Macragge", "summary": ""},
+    {"name": "Honour or Death", "summary": ""},
+    {"name": "Captain of the Honour Guard", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---ultramarines/4796-e4e0-774f-6785/cato-sicarius"
+}

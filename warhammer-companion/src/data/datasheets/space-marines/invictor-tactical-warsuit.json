@@ -1,0 +1,27 @@
+{
+  "name": "Invictor Tactical Warsuit",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Invictor Tactical Warsuit", "Imperium", "Phobos"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Invictor Tactical Warsuit", "M": "10\"", "T": "9", "SV": "3+", "W": "12", "LD": "6+", "OC": "4", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Fragstorm grenade launcher", "range": "18\"", "A": "3", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 1"]},
+    {"name": "Heavy Bolter", "range": "36\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "2", "keywords": ["RAPID FIRE 2", "SUSTAINED HITS 1"]},
+    {"name": "Incendium Cannon", "range": "12\"", "A": "4", "BS": "-", "S": "6", "AP": "-1", "D": "2", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Ironhail Heavy Stubbers", "range": "36\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 6"]},
+    {"name": "Twin Ironhail Autocannon", "range": "48\"", "A": "4", "BS": "3+", "S": "9", "AP": "-1", "D": "3", "keywords": ["TWIN-LINKED"]}
+  ],
+  "melee": [
+    {"name": "Invictor Fist", "range": "Melee", "A": "5", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": []}
+  ],
+  "coreAbilities": ["Scouts ?", "Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Forward Assault Warsuit", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/868c-850d-ca57-b4b7/invictor-tactical-warsuit"
+}

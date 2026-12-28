@@ -1,0 +1,24 @@
+{
+  "name": "Bladeguard Ancient",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Infantry", "Character", "Imperium", "Bladeguard Ancient", "Tacticus", "Ancient", "Explosives", "Support"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Bladeguard Ancient", "M": "6\"", "T": "5", "SV": "3+", "W": "4", "LD": "6+", "OC": "3", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Relics of Battle", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Support", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Deeds of Legend", "summary": ""},
+    {"name": "Raise the Banner", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/b596-18b1-d905-fd1d/bladeguard-ancient"
+}

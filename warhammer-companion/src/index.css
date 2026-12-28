@@ -1,154 +1,89 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap');
+@import 'tailwindcss';
+@import '@fontsource-variable/geist/wght.css';
 
+/* Colours by job. Accent is only for things you can tap; danger is only for problems. */
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-
-  /* Elevation — blue-tinted shadows per design system */
-  --shadow:   rgba(23,23,23,0.08) 0px 15px 35px;
-  --shadow-1: rgba(23,23,23,0.06) 0px 3px 6px;
-  --shadow-3: rgba(50,50,93,0.25) 0px 30px 45px -30px, rgba(0,0,0,0.1) 0px 18px 36px -18px;
-
-  --sans:    'Inter', sans-serif;
-  --heading: 'Inter', sans-serif;
-  --mono:    ui-monospace, Consolas, monospace;
-
-  /* Spacing (8px base unit) */
-  --space-1:  2px;
-  --space-2:  4px;
-  --space-3:  6px;
-  --space-4:  8px;
-  --space-5:  10px;
-  --space-6:  12px;
-  --space-7:  16px;
-  --space-8:  20px;
-  --space-9:  24px;
-  --space-10: 32px;
-  --space-11: 48px;
-  --space-12: 64px;
-
-  /* Border radius */
-  --radius-micro: 1px;
-  --radius-std:   4px;
-  --radius-card:  5px;
-  --radius-nav:   6px;
-  --radius-lg:    8px;
-
-  /* Body: 18px weight 300 line-height 1.40 */
-  font-family: var(--sans);
-  font-size: 18px;
-  font-weight: 300;
-  line-height: 1.40;
-  letter-spacing: 0.18px;
-  font-feature-settings: "cv11";
   color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 640px) {
-    font-size: 16px;
-  }
+  --canvas: var(--color-neutral-100);
+  --surface: var(--color-white);
+  --sunken: var(--color-neutral-200);
+  --ink: var(--color-neutral-950);
+  --muted: var(--color-neutral-600);
+  --line: var(--color-neutral-200);
+  --accent: var(--color-blue-700);
+  --danger: var(--color-red-700);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:   rgba(23,23,23,0.18) 0px 15px 35px;
-    --shadow-1: rgba(23,23,23,0.14) 0px 3px 6px;
-    --shadow-3: rgba(50,50,93,0.40) 0px 30px 45px -30px, rgba(0,0,0,0.25) 0px 18px 36px -18px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
+    --canvas: var(--color-black);
+    --surface: var(--color-neutral-900);
+    --sunken: var(--color-neutral-800);
+    --ink: var(--color-neutral-50);
+    --muted: var(--color-neutral-400);
+    --line: var(--color-neutral-800);
+    --accent: var(--color-blue-400);
+    --danger: var(--color-red-400);
   }
 }
 
-body {
-  margin: 0;
+@theme {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
 }
 
-#root {
-  /* nearest to 1126px: centred with max ~1080px per spec; kept at 1126px to preserve layout */
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 300;
-  color: var(--text-h);
-}
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    font-kerning: normal;
+  }
 
-/* Display / hero: 48–56px weight 300 letter-spacing -0.96px to -1.4px */
-h1 {
-  font-size: 56px;
-  line-height: 1.10;
-  letter-spacing: -1.12px;
-  margin: var(--space-10) 0;
+  body {
+    @apply bg-canvas text-ink antialiased;
+  }
 
-  @media (max-width: 640px) {
-    font-size: 32px;
-    letter-spacing: -0.64px;
-    margin: var(--space-8) 0;
+  h1 {
+    @apply text-4xl font-bold tracking-tight text-balance;
+  }
+
+  h2 {
+    @apply text-2xl font-bold tracking-tight;
+  }
+
+  h3 {
+    @apply text-lg font-semibold;
+  }
+
+  button:not(:disabled),
+  summary,
+  label:has(input, select) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
   }
 }
 
-/* Sub-heading: 22–26px weight 300 letter-spacing -0.22px to -0.26px */
-h2 {
-  font-size: 24px;
-  line-height: 1.10;
-  letter-spacing: -0.24px;
-  margin: 0 0 var(--space-4);
-
-  @media (max-width: 640px) {
-    font-size: 22px;
-    letter-spacing: -0.22px;
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: rise 200ms ease-out;
   }
 }
 
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: var(--radius-std);
-  color: var(--text-h);
-  font-variant-numeric: tabular-nums;
-}
-
-code {
-  font-size: 16px;
-  line-height: 1.40;
-  padding: var(--space-2) var(--space-4);
-  background: var(--code-bg);
+@keyframes rise {
+  from {
+    transform: translateY(1rem);
+    opacity: 0;
+  }
 }

@@ -1,0 +1,7 @@
+# Rulebooks and datasheets stay out of the repo
+*.pdf
+*.PDF
+/40k rules and units/
+
+# macOS
+.DS_Store

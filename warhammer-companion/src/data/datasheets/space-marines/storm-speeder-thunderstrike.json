@@ -1,0 +1,26 @@
+{
+  "name": "Storm Speeder Thunderstrike",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Fly", "Imperium", "Storm Speeder Thunderstrike", "Frame", "Speeder"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Storm Speeder Thunderstrike", "M": "14\"", "T": "9", "SV": "3+", "W": "11", "LD": "6+", "OC": "3", "invuln": null, "base": "90mm"}
+  ],
+  "ranged": [
+    {"name": "Stormfury Missile Launcher", "range": "48\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": []},
+    {"name": "Thunderstrike Icarus Rocket Pod", "range": "24\"", "A": "6", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["ANTI-FLY 2+"]},
+    {"name": "Thunderstrike Las-talon", "range": "36\"", "A": "2", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": []}
+  ],
+  "melee": [
+    {"name": "Armoured Impact", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Thunderstrike", "summary": ""},
+    {"name": "Shattered Defences", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/e1c7-4bd8-ebad-6154/storm-speeder-thunderstrike"
+}

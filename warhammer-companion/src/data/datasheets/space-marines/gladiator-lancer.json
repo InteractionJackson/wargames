@@ -1,0 +1,24 @@
+{
+  "name": "Gladiator Lancer",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Imperium", "Smoke", "Gladiator Lancer", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Gladiator Lancer", "M": "10\"", "T": "10", "SV": "3+", "W": "12", "LD": "6+", "OC": "3", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Defensive Array", "range": "24\"", "A": "6", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 6"]},
+    {"name": "Lancer Laser Destroyer", "range": "72\"", "A": "2", "BS": "3+", "S": "14", "AP": "-3", "D": "D6+3", "keywords": ["HEAVY"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Combat Doctrines", "Damaged"],
+  "abilities": [
+    {"name": "Aqullon Optics", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/774e-1b48-d9b4-84b8/gladiator-lancer"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Captain with Jump Pack",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Character",
+  "keywords": ["Character", "Infantry", "Captain", "Imperium", "Fly", "Jump Pack", "Tacticus", "Leader", "Explosives"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Captain with Jump Pack", "M": "12\"", "T": "5", "SV": "3+", "W": "5", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Hand flamer", "range": "9\"", "A": "3", "BS": "-", "S": "4", "AP": "0", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT"]},
+    {"name": "Heavy Bolt Pistol", "range": "18\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol - standard", "range": "12\"", "A": "1", "BS": "2+", "S": "7", "AP": "-2", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Plasma pistol - supercharge", "range": "12\"", "A": "1", "BS": "2+", "S": "8", "AP": "-3", "D": "2", "keywords": ["HAZARDOUS", "CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Astartes Chainsword", "range": "Melee", "A": "8", "WS": "2+", "S": "5", "AP": "-1", "D": "1", "keywords": ["SUSTAINED HITS"]},
+    {"name": "Power fist", "range": "Melee", "A": "5", "WS": "2+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Relic Weapon", "range": "Melee", "A": "6", "WS": "2+", "S": "6", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Thunder Hammer", "range": "Melee", "A": "5", "WS": "3+", "S": "8", "AP": "-2", "D": "3", "keywords": ["DEVASTATING WOUNDS"]}
+  ],
+  "coreAbilities": ["Deep Strike", "Leader", "Combat Doctrines", "Transhuman Strategist"],
+  "abilities": [
+    {"name": "Angel's Wrath", "summary": ""},
+    {"name": "Strategic Acumen", "summary": ""},
+    {"name": "Relic Shield", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/959a-a3bc-4814-fa9a/captain-with-jump-pack"
+}

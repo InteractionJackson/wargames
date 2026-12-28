@@ -1,0 +1,26 @@
+{
+  "name": "Battlewagon",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Transport", "Battlewagon", "Frame", "Wagon"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Battlewagon", "M": "10\"", "T": "11", "SV": "3+", "W": "16", "LD": "7+", "OC": "5", "invuln": "6+", "base": "Hull"}
+  ],
+  "ranged": [
+    {"name": "Big Shoota", "range": "36\"", "A": "3", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Crushin' Bulk", "range": "Melee", "A": "6", "WS": "3+", "S": "8", "AP": "-2", "D": "2", "keywords": ["CLEAVE 1"]},
+    {"name": "Grabbin' Klaw", "range": "Melee", "A": "2", "WS": "3+", "S": "10", "AP": "-2", "D": "2", "keywords": ["EXTRA ATTACKS"]},
+    {"name": "Wreckin' Ball", "range": "Melee", "A": "1", "WS": "3+", "S": "10", "AP": "0", "D": "D6", "keywords": ["CLEAVE 2", "EXTRA ATTACKS"]}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Firing Deck ?", "Waaagh!", "Damaged"],
+  "abilities": [
+    {"name": "Mobile Fortress", "summary": ""},
+    {"name": "Transport", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/9af5-6820-1ff2-6c01/battlewagon"
+}

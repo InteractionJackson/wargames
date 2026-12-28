@@ -1,0 +1,25 @@
+{
+  "name": "Killa Kans",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Walker", "Killa Kans", "Grots"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Killa Kan", "M": "8\"", "T": "7", "SV": "3+", "W": "5", "LD": "8+", "OC": "2", "invuln": "6+", "base": "60mm"}
+  ],
+  "ranged": [
+    {"name": "Kan Blasta - Dakka", "range": "24\"", "A": "4", "BS": "4+", "S": "6", "AP": "-1", "D": "1", "keywords": ["BLAST 1", "IGNORES COVER", "SUSTAINED HITS 1"]},
+    {"name": "Kan Blasta - Kill Shot", "range": "24\"", "A": "2", "BS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Kan Blasta - Point Blank", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Kan Klaw", "range": "Melee", "A": "3", "WS": "4+", "S": "8", "AP": "-2", "D": "3", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Waaagh!"],
+  "abilities": [
+    {"name": "Spiteful Power Trip", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/7e0e-317a-ac55-3a79/killa-kans"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Tankbustas",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Tankbustas", "Explosives"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Nob", "M": "6\"", "T": "5", "SV": "4+", "W": "3", "LD": "7+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Tankbusta", "M": "6\"", "T": "5", "SV": "4+", "W": "2", "LD": "7+", "OC": "1", "invuln": null, "base": "32mm"}
+  ],
+  "ranged": [
+    {"name": "Busta Rokkit Launcha - Hunter (Hunter: MONSTER/VEHICLE)", "range": "24\"", "A": "3", "BS": "4+", "S": "12", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Busta Rokkit Launcha - Standard", "range": "24\"", "A": "2", "BS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Rokkit pistol", "range": "12\"", "A": "1", "BS": "4+", "S": "10", "AP": "-2", "D": "3", "keywords": ["CLOSE-QUARTERS"]}
+  ],
+  "melee": [
+    {"name": "Choppa", "range": "Melee", "A": "4", "WS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": []},
+    {"name": "Gitstikka", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []},
+    {"name": "Smash Hammer - Hunter (Hunter: MONSTER/VEHICLE)", "range": "Melee", "A": "3", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Smash Hammer - Standard", "range": "Melee", "A": "3", "WS": "3+", "S": "7", "AP": "-2", "D": "2", "keywords": []}
+  ],
+  "coreAbilities": ["Waaagh!"],
+  "abilities": [
+    {"name": "Rokkit Barrage", "summary": ""},
+    {"name": "Bomb Squig (Once per turn, twice per battle, per unit)", "summary": ""},
+    {"name": "Pulsa Rokkit (Once per battle, per unit)", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/8fe6-8fee-a58c-2ed/tankbustas"
+}

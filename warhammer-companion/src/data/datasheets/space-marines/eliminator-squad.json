@@ -1,0 +1,28 @@
+{
+  "name": "Eliminator Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Phobos", "Eliminator Squad", "Explosives", "Smoke"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Eliminator Squad", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Eliminator Sergeant", "M": "8\"", "T": "4", "SV": "3+", "W": "2", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Bolt Sniper Rifle", "range": "36\"", "A": "1", "BS": "3+", "S": "6", "AP": "-2", "D": "3", "keywords": ["HEAVY", "PRECISION"]},
+    {"name": "Bolt pistol", "range": "12\"", "A": "1", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS"]},
+    {"name": "Instigator Bolt Carbine", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-2", "D": "2", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "PRECISION", "RAPID FIRE 2"]},
+    {"name": "Las fusil", "range": "36\"", "A": "1", "BS": "3+", "S": "10", "AP": "-3", "D": "D3+3", "keywords": ["HEAVY"]}
+  ],
+  "melee": [
+    {"name": "Ceramite Fists", "range": "Melee", "A": "3", "WS": "3+", "S": "5", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Infiltrators", "Stealth", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Special-issue Optics and Ammunition", "summary": ""},
+    {"name": "Chameleoline Cloaks", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/be63-b837-d723-d3c6/eliminator-squad"
+}

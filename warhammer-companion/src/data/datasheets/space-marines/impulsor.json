@@ -1,0 +1,32 @@
+{
+  "name": "Impulsor",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Dedicated Transport",
+  "keywords": ["Vehicle", "Transport", "Dedicated Transport", "Imperium", "Impulsor", "Frame"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Impulsor", "M": "12\"", "T": "9", "SV": "3+", "W": "11", "LD": "6+", "OC": "2", "invuln": null, "base": "100mm"}
+  ],
+  "ranged": [
+    {"name": "Bellicatus Missile Array - Frag", "range": "48\"", "A": "4", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 1"]},
+    {"name": "Bellicatus Missile Array - Icarus", "range": "48\"", "A": "3", "BS": "3+", "S": "6", "AP": "-1", "D": "2", "keywords": ["ANTI-FLY 2+"]},
+    {"name": "Bellicatus Missile Array - Krak", "range": "48\"", "A": "1", "BS": "3+", "S": "10", "AP": "-2", "D": "D3+3", "keywords": []},
+    {"name": "Fragstorm Grenade Launchers", "range": "18\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Ironhail Heavy Stubber", "range": "36\"", "A": "3", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 3"]},
+    {"name": "Ironhail Skytalon Array", "range": "36\"", "A": "6", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 6"]},
+    {"name": "Storm Bolters", "range": "24\"", "A": "4", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 4"]}
+  ],
+  "melee": [
+    {"name": "Armoured Hull", "range": "Melee", "A": "3", "WS": "4+", "S": "6", "AP": "0", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deadly Demise ?", "Firing Deck ?", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Transport", "summary": ""},
+    {"name": "Rapid Disembarkation", "summary": ""},
+    {"name": "Orbital Comms Array", "summary": ""},
+    {"name": "Shield Dome", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/3fe5-fdf6-5abc-c60f/impulsor"
+}

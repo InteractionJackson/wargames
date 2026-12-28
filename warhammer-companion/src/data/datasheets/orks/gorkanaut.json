@@ -1,0 +1,30 @@
+{
+  "name": "Gorkanaut",
+  "faction": "orks",
+  "chapter": null,
+  "role": "Vehicle",
+  "keywords": ["Vehicle", "Titanic", "Towering", "Walker", "Transport", "Gorkanaut"],
+  "factionKeywords": ["Orks"],
+  "models": [
+    {"name": "Gorkanaut", "M": "9\"", "T": "12", "SV": "2+", "W": "20", "LD": "7+", "OC": "8", "invuln": "6+", "base": "170x109mm"}
+  ],
+  "ranged": [
+    {"name": "Deffstorm Mega-shoota - Aimed", "range": "36\"", "A": "20", "BS": "5+", "S": "6", "AP": "-1", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE"]},
+    {"name": "Deffstorm Mega-shoota - Point Blank", "range": "12\"", "A": "3D6", "BS": "-", "S": "6", "AP": "-1", "D": "1", "keywords": ["TORRENT"]},
+    {"name": "Dual Big Shoota", "range": "36\"", "A": "6", "BS": "5+", "S": "5", "AP": "0", "D": "1", "keywords": ["LETHAL HITS: non-MONSTER/VEHICLE", "RAPID FIRE 4"]},
+    {"name": "Rokkit Launcha - Blasta", "range": "24\"", "A": "2", "BS": "5+", "S": "4", "AP": "0", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Rokkit Launcha - Busta", "range": "24\"", "A": "2", "BS": "5+", "S": "10", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Skorcha", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "0", "D": "1", "keywords": ["BLAST 1", "TORRENT"]}
+  ],
+  "melee": [
+    {"name": "Klaw of Gork", "range": "Melee", "A": "6", "WS": "3+", "S": "18", "AP": "-3", "D": "6", "keywords": ["CLEAVE 3"]}
+  ],
+  "coreAbilities": ["Damaged", "Super-Heavy Walker", "Waaagh!", "Deadly Demise ?"],
+  "abilities": [
+    {"name": "Big an’ Stompy", "summary": ""},
+    {"name": "Transport", "summary": ""},
+    {"name": "Gut Hatch", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/xenos---orks/c5a3-4245-9b6a-fb8/gorkanaut"
+}

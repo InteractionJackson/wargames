@@ -1,0 +1,32 @@
+{
+  "name": "Terminator Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Terminator", "Terminator Squad"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Terminator Sergeant", "M": "5\"", "T": "6", "SV": "2+", "W": "3", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"},
+    {"name": "Terminator Squad", "M": "5\"", "T": "6", "SV": "2+", "W": "3", "LD": "6+", "OC": "1", "invuln": "4+", "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Assault Cannon", "range": "24\"", "A": "6", "BS": "3+", "S": "6", "AP": "-2", "D": "1", "keywords": ["SUSTAINED HITS 1"]},
+    {"name": "Cyclone missile launcher - frag", "range": "36\"", "A": "8", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 2"]},
+    {"name": "Cyclone missile launcher - krak", "range": "36\"", "A": "2", "BS": "3+", "S": "10", "AP": "-2", "D": "D3+3", "keywords": []},
+    {"name": "Heavy Flamer", "range": "12\"", "A": "3", "BS": "-", "S": "5", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT"]},
+    {"name": "Storm bolter", "range": "24\"", "A": "2", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["RAPID FIRE 2"]}
+  ],
+  "melee": [
+    {"name": "Chainfist - Hunter: Monster/Vehicle", "range": "Melee", "A": "3", "WS": "3+", "S": "12", "AP": "-2", "D": "3", "keywords": []},
+    {"name": "Chainfist - Standard", "range": "Melee", "A": "2", "WS": "4+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power fist", "range": "Melee", "A": "3", "WS": "3+", "S": "8", "AP": "-2", "D": "2", "keywords": []},
+    {"name": "Power weapon", "range": "Melee", "A": "5", "WS": "3+", "S": "5", "AP": "-2", "D": "1", "keywords": []}
+  ],
+  "coreAbilities": ["Deep Strike", "Combat Doctrines"],
+  "abilities": [
+    {"name": "Fury of the First", "summary": ""},
+    {"name": "Teleport Homer", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/13d8-1933-472c-80ed/terminator-squad"
+}

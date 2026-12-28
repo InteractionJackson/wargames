@@ -1,0 +1,27 @@
+{
+  "name": "Aggressor Squad",
+  "faction": "space-marines",
+  "chapter": null,
+  "role": "Infantry",
+  "keywords": ["Infantry", "Imperium", "Gravis", "Aggressor Squad"],
+  "factionKeywords": ["Adeptus Astartes"],
+  "models": [
+    {"name": "Aggressor Sergeant", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"},
+    {"name": "Aggressors", "M": "5\"", "T": "6", "SV": "3+", "W": "3", "LD": "6+", "OC": "1", "invuln": null, "base": "40mm"}
+  ],
+  "ranged": [
+    {"name": "Auto Boltstorm Gauntlets", "range": "18\"", "A": "3", "BS": "3+", "S": "5", "AP": "-1", "D": "1", "keywords": ["TWIN-LINKED"]},
+    {"name": "Flamestorm Gauntlets", "range": "12\"", "A": "3", "BS": "-", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 2", "TORRENT", "TWIN-LINKED"]},
+    {"name": "Flamestorm Gauntlets - Close-quarters", "range": "12\"", "A": "3", "BS": "-", "S": "4", "AP": "-1", "D": "1", "keywords": ["CLOSE-QUARTERS", "TORRENT", "TWIN-LINKED"]},
+    {"name": "Fragstorm grenade launcher", "range": "18\"", "A": "3", "BS": "3+", "S": "4", "AP": "-1", "D": "1", "keywords": ["BLAST 1"]}
+  ],
+  "melee": [
+    {"name": "Twin power fist", "range": "Melee", "A": "3", "WS": "3+", "S": "8", "AP": "-2", "D": "2", "keywords": ["TWIN-LINKED"]}
+  ],
+  "coreAbilities": ["Combat Doctrines"],
+  "abilities": [
+    {"name": "Close-quarters Firepower", "summary": ""}
+  ],
+  "checked": false,
+  "source": "https://www.newrecruit.eu/wiki/wh40k-11e/warhammer-40%2C000-11th-edition/imperium---adeptus-astartes---space-marines/d0e-d643-2621-7cc9/aggressor-squad"
+}
