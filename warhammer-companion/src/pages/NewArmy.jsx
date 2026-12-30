@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Screen from '../components/Screen.jsx';
 import SizePicker from '../components/SizePicker.jsx';
-import { Button, Card, ChoiceRow, Section, TextField } from '../components/ui.jsx';
+import { Button, ChoiceRow, Section, TextField } from '../components/ui.jsx';
 import { FACTIONS, getFaction } from '../data/index.js';
 import { createArmy } from '../lib/army.js';
 import { useArmies } from '../state/armies.js';
@@ -24,20 +24,18 @@ export default function NewArmy() {
 
   return (
     <Screen
-      title="New army" back={{ to: '/', label: 'Armies' }}
+      title="New army" back={{ to: '/', label: 'Armies' }} closes
       footer={<Button kind="primary" type="submit" form="new-army" disabled={invalid}>{invalid ? 'Enter a points limit' : 'Create army'}</Button>}
     >
-      <form id="new-army" onSubmit={create}>
-        <div className="mt-6">
-          <TextField label="Name" value={form.name} placeholder={fallback} maxLength={60} onChange={(e) => set({ name: e.target.value })} />
-        </div>
+      <form id="new-army" onSubmit={create} className="flex flex-col gap-4">
+        <TextField label="Army name" value={form.name} placeholder={fallback} maxLength={60} onChange={(e) => set({ name: e.target.value })} />
         <Section title="Faction">
-          <Card as="fieldset">
+          <fieldset>
             <legend className="sr-only">Faction</legend>
             {FACTIONS.map((f) => (
               <ChoiceRow key={f.id} name="faction" title={f.name} checked={form.faction === f.id} onChange={() => set({ faction: f.id })} />
             ))}
-          </Card>
+          </fieldset>
         </Section>
         <Section title="Size">
           <SizePicker size={form.size} customPoints={form.customPoints} onChange={set} />

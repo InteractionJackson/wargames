@@ -8,6 +8,7 @@ import ArmyDetachments from './pages/ArmyDetachments.jsx';
 import ArmyLayout from './pages/ArmyLayout.jsx';
 import ArmySettings from './pages/ArmySettings.jsx';
 import ArmyUnit from './pages/ArmyUnit.jsx';
+import EditUnit from './pages/EditUnit.jsx';
 import NewArmy from './pages/NewArmy.jsx';
 import { ReferenceDetachments, ReferenceEmpty, ReferenceLayout, ReferenceRules, ReferenceUnit, ReferenceUnits } from './pages/Reference.jsx';
 import ArmiesProvider from './state/ArmiesProvider.jsx';
@@ -16,7 +17,7 @@ function Tab({ to, icon, active, children }) {
   return (
     <NavLink
       to={to} aria-current={active ? 'page' : undefined}
-      className={`flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-sm md:min-h-18 md:flex-none ${active ? 'text-accent' : 'text-muted'}`}
+      className={`flex h-12.5 w-25.5 flex-col items-center justify-center gap-px rounded-full px-2 text-[0.625rem] leading-3 md:h-14 md:w-18 md:rounded-2xl md:text-xs ${active ? 'bg-tint font-semibold text-accent-strong' : 'font-medium text-ink'}`}
     >
       <Icon name={icon} className="size-6" />
       {children}
@@ -25,9 +26,11 @@ function Tab({ to, icon, active, children }) {
 }
 
 function Shell() {
-  const inReference = useLocation().pathname.startsWith('/reference');
+  const { pathname } = useLocation();
+  const inReference = pathname.startsWith('/reference');
+  const atTop = pathname === '/' || pathname === '/reference'; // Deeper screens have a back button instead.
   return (
-    <div className="flex h-dvh flex-col md:flex-row">
+    <div className={`relative flex h-dvh flex-col md:flex-row ${atTop ? 'max-md:[--tabs:4.75rem]' : ''}`}>
       <main className="min-h-0 min-w-0 flex-1 md:order-last">
         <Routes>
           <Route index element={<Armies />} />
@@ -38,6 +41,7 @@ function Shell() {
             <Route path="add" element={<AddUnitList />} />
             <Route path="add/:unitId" element={<AddUnitPreview />} />
             <Route path="unit/:uid" element={<ArmyUnit />} />
+            <Route path="unit/:uid/edit" element={<EditUnit />} />
             <Route path="detachments" element={<ArmyDetachments />} />
             <Route path="settings" element={<ArmySettings />} />
           </Route>
@@ -51,7 +55,10 @@ function Shell() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      <nav aria-label="Main" className="flex shrink-0 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] md:w-20 md:flex-col md:border-t-0 md:border-r md:pt-4">
+      <nav
+        aria-label="Main"
+        className={`max-md:floating absolute bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-1/2 flex shrink-0 -translate-x-1/2 rounded-full p-1 md:static md:w-20 md:translate-x-0 md:flex-col md:items-center md:gap-2 md:rounded-none md:bg-surface md:pt-4 ${atTop ? '' : 'max-md:hidden'}`}
+      >
         <Tab to="/" icon="armies" active={!inReference}>Armies</Tab>
         <Tab to="/reference" icon="reference" active={inReference}>Reference</Tab>
       </nav>

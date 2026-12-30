@@ -1,34 +1,57 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/geist/wght.css';
+@import '@fontsource-variable/geist-mono/wght.css';
 
-/* Colours by job. Accent is only for things you can tap; danger is only for problems. */
+/*
+ * Colours by job, from the Figma palette. Accent is only for things you can tap; danger is only for problems.
+ * The palette is light only, so the dark values are derived from it.
+ */
 :root {
   color-scheme: light dark;
-  --canvas: var(--color-neutral-100);
-  --surface: var(--color-white);
-  --sunken: var(--color-neutral-200);
-  --ink: var(--color-neutral-950);
-  --muted: var(--color-neutral-600);
-  --line: var(--color-neutral-200);
-  --accent: var(--color-blue-700);
-  --danger: var(--color-red-700);
+  --canvas: #f6f9fb;
+  --surface: #ffffff;
+  --sunken: #dce4ea;
+  --ink: #072232;
+  --muted: #5a6f7e;
+  --faint: #7c8f9d;
+  --line: #f6f9fb; /* Between rows, so it matches the canvas. */
+  --stroke: #dce4ea; /* Around text fields. */
+  --brand: #00a3cc;
+  --accent: #007a99;
+  --accent-strong: #016883; /* Accent on a tinted background, where plain accent is too faint to read. */
+  --on-accent: #ffffff;
+  --tint: #d8f2fc;
+  --button: #e7e7e7;
+  --danger: #b7162d;
+  --danger-tint: #ffedec;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --canvas: var(--color-black);
-    --surface: var(--color-neutral-900);
-    --sunken: var(--color-neutral-800);
-    --ink: var(--color-neutral-50);
-    --muted: var(--color-neutral-400);
-    --line: var(--color-neutral-800);
-    --accent: var(--color-blue-400);
-    --danger: var(--color-red-400);
+    --canvas: #04161f;
+    --surface: #0b2b3d;
+    --sunken: #1d4054;
+    --ink: #f6f9fb;
+    --muted: #a3b4c0;
+    --faint: #8fa2af;
+    --line: #04161f;
+    --stroke: #2f5469;
+    --accent: #7bd2f2;
+    --accent-strong: #7bd2f2;
+    --on-accent: #04161f;
+    --tint: #0f4358;
+    --button: #1d4054;
+    --danger: #ff9b9b;
+    --danger-tint: #4a1f2a;
   }
 }
 
 @theme {
   --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --text-sm--line-height: 1.3;
+  --text-base--line-height: 1.3;
+  --text-lg--line-height: 1.3;
 }
 
 @theme inline {
@@ -37,9 +60,17 @@
   --color-sunken: var(--sunken);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
+  --color-faint: var(--faint);
   --color-line: var(--line);
+  --color-stroke: var(--stroke);
+  --color-brand: var(--brand);
   --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+  --color-tint: var(--tint);
+  --color-button: var(--button);
   --color-danger: var(--danger);
+  --color-danger-tint: var(--danger-tint);
 }
 
 @layer base {
@@ -49,19 +80,19 @@
   }
 
   body {
-    @apply bg-canvas text-ink antialiased;
+    @apply bg-canvas text-base text-ink antialiased;
   }
 
   h1 {
-    @apply text-4xl font-bold tracking-tight text-balance;
+    @apply text-[2rem] leading-none font-black tracking-[-1px] text-balance;
   }
 
   h2 {
-    @apply text-2xl font-bold tracking-tight;
+    @apply text-sm leading-none font-semibold text-muted;
   }
 
   h3 {
-    @apply text-lg font-semibold;
+    @apply text-base font-medium;
   }
 
   button:not(:disabled),
@@ -75,15 +106,19 @@
   }
 }
 
+@utility floating {
+  @apply bg-surface/75 shadow-lg ring-1 shadow-ink/10 ring-ink/5 backdrop-blur-xl backdrop-saturate-150 dark:shadow-black/40 dark:ring-white/10;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   dialog[open] {
-    animation: rise 200ms ease-out;
+    animation: rise 250ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 }
 
 @keyframes rise {
   from {
-    transform: translateY(1rem);
+    transform: translateY(min(100%, 12rem));
     opacity: 0;
   }
 }
