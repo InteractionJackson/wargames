@@ -71,7 +71,7 @@ export default function ArmyLayout() {
   const army = armies.find((a) => a.id === id);
   const atRoot = useMatch('/army/:id');
   const adding = useMatch('/army/:id/add/*');
-  const unitMatch = useMatch('/army/:id/unit/:uid');
+  const unitMatch = useMatch('/army/:id/unit/:uid/*');
   const context = useMemo(() => ({ army, update: (change) => updateArmy(id, change) }), [army, id, updateArmy]);
 
   if (!army) {

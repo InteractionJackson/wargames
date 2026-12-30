@@ -8,6 +8,7 @@ import ArmyDetachments from './pages/ArmyDetachments.jsx';
 import ArmyLayout from './pages/ArmyLayout.jsx';
 import ArmySettings from './pages/ArmySettings.jsx';
 import ArmyUnit from './pages/ArmyUnit.jsx';
+import EditUnit from './pages/EditUnit.jsx';
 import NewArmy from './pages/NewArmy.jsx';
 import { ReferenceDetachments, ReferenceEmpty, ReferenceLayout, ReferenceRules, ReferenceUnit, ReferenceUnits } from './pages/Reference.jsx';
 import ArmiesProvider from './state/ArmiesProvider.jsx';
@@ -40,6 +41,7 @@ function Shell() {
             <Route path="add" element={<AddUnitList />} />
             <Route path="add/:unitId" element={<AddUnitPreview />} />
             <Route path="unit/:uid" element={<ArmyUnit />} />
+            <Route path="unit/:uid/edit" element={<EditUnit />} />
             <Route path="detachments" element={<ArmyDetachments />} />
             <Route path="settings" element={<ArmySettings />} />
           </Route>
