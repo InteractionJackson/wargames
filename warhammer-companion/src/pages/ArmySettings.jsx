@@ -37,17 +37,15 @@ export default function ArmySettings() {
 
   return (
     <Screen title="Edit army" back={{ to: `/army/${army.id}`, label: 'Army' }} backOnPhoneOnly>
-      <div className="mt-6">
-        <TextField
-          key={army.id} label="Name" defaultValue={army.name} maxLength={60}
-          onChange={(e) => e.target.value.trim() && update((a) => ({ ...a, name: e.target.value.trim() }))}
-          onBlur={(e) => { if (!e.target.value.trim()) e.target.value = army.name; }}
-        />
-      </div>
+      <TextField
+        key={army.id} label="Army name" defaultValue={army.name} maxLength={60}
+        onChange={(e) => e.target.value.trim() && update((a) => ({ ...a, name: e.target.value.trim() }))}
+        onBlur={(e) => { if (!e.target.value.trim()) e.target.value = army.name; }}
+      />
       <Section title="Size">
         <SizePicker size={army.size} customPoints={army.customPoints} onChange={(change) => update((a) => ({ ...a, ...change }))} />
       </Section>
-      <div className="mt-8 space-y-3">
+      <div className="mt-4 space-y-3">
         <Button onClick={share}>{navigator.share ? 'Share as text' : 'Copy as text'}</Button>
         <Button onClick={duplicate}>Duplicate army</Button>
         <Button kind="danger" onClick={remove}>Delete army</Button>
