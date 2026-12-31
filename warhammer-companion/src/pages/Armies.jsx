@@ -1,5 +1,5 @@
 import Screen from '../components/Screen.jsx';
-import { Button, Card, LinkRow } from '../components/ui.jsx';
+import { BarLink, Card, LinkRow } from '../components/ui.jsx';
 import { FACTIONS, getFaction } from '../data/index.js';
 import { armyPoints, getSize, plural } from '../lib/army.js';
 import { useArmies } from '../state/armies.js';
@@ -7,7 +7,7 @@ import { useArmies } from '../state/armies.js';
 export default function Armies() {
   const { armies } = useArmies();
   return (
-    <Screen title="Armies" footer={<Button to="/new" kind="primary">New army</Button>}>
+    <Screen title="Armies" action={<BarLink to="/new">New army</BarLink>}>
       {armies.length === 0 ? (
         <p className="px-4 text-muted">Create an army to start adding units. It’s saved on this device.</p>
       ) : (
