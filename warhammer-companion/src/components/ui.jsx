@@ -20,6 +20,15 @@ export function BarLink({ to, className = '', children, ...props }) {
   return to ? <Link to={to} className={styles} {...props}>{children}</Link> : <button type="button" className={styles} {...props}>{children}</button>;
 }
 
+/** Icon button for the top bar. The tappable area is larger than the shape. */
+export function BarIconLink({ to, icon, label }) {
+  return (
+    <Link to={to} aria-label={label} className="group -mr-1.5 grid size-11 place-items-center rounded-2xl text-accent">
+      <span className="grid size-8 place-items-center rounded-xl bg-sunken group-active:bg-tint"><Icon name={icon} className="size-6" /></span>
+    </Link>
+  );
+}
+
 const CARD = 'overflow-hidden rounded-2xl bg-surface';
 const DIVIDED = 'divide-y-2 divide-line';
 
