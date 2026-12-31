@@ -10,7 +10,7 @@ function Numbers({ values, className = '' }) {
   return (
     <dl className={`grid grid-cols-[repeat(6,minmax(max-content,1fr))] text-center ${className}`}>
       {values.map(([label, value]) => (
-        <div key={label} className="flex flex-col px-0.5">
+        <div key={label} className="flex flex-col gap-2 px-0.5">
           <dt className="font-medium text-muted">{label}</dt>
           <dd className="font-mono text-lg font-semibold whitespace-nowrap">{show(value)}</dd>
         </div>
@@ -78,7 +78,7 @@ export default function Datasheet({ sheet, faction, linkTo }) {
         {sheet.models.map((m) => (
           <div key={m.name} className="py-3">
             {sheet.models.length > 1 && <h3 className="mb-2 px-4">{m.name}</h3>}
-            <Numbers className="gap-y-1" values={['M', 'T', 'SV', 'W', 'LD', 'OC'].map((k) => [k, m[k]])} />
+            <Numbers values={['M', 'T', 'SV', 'W', 'LD', 'OC'].map((k) => [k, m[k]])} />
             {m.invuln && <p className="mt-3 px-4 text-muted">Invulnerable save <strong className="font-mono text-lg font-semibold text-ink">{m.invuln}</strong></p>}
           </div>
         ))}
