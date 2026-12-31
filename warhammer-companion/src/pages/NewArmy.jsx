@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import Screen from '../components/Screen.jsx';
 import SizePicker from '../components/SizePicker.jsx';
 import { Button, ChoiceRow, Section, TextField } from '../components/ui.jsx';
@@ -10,7 +10,8 @@ import { useArmies } from '../state/armies.js';
 export default function NewArmy() {
   const { addArmy } = useArmies();
   const navigate = useNavigate();
-  const [form, setForm] = useState({ name: '', faction: FACTIONS[0].id, size: 'strike-force', customPoints: 3000 });
+  const [params] = useSearchParams();
+  const [form, setForm] = useState({ name: '', faction: (getFaction(params.get('faction')) ?? FACTIONS[0]).id, size: 'strike-force', customPoints: 3000 });
   const set = (change) => setForm((f) => ({ ...f, ...change }));
   const fallback = `${getFaction(form.faction).name} army`;
   const invalid = form.size === 'custom' && !form.customPoints;

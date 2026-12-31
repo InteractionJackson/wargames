@@ -10,6 +10,7 @@
   color-scheme: light dark;
   --canvas: #f6f9fb;
   --surface: #ffffff;
+  --well: #edf3f7; /* Holds a group of white tiles, and sits behind their icons. */
   --sunken: #dce4ea;
   --ink: #072232;
   --muted: #5a6f7e;
@@ -30,6 +31,7 @@
   :root {
     --canvas: #04161f;
     --surface: #0b2b3d;
+    --well: #07212e;
     --sunken: #1d4054;
     --ink: #f6f9fb;
     --muted: #a3b4c0;
@@ -57,6 +59,7 @@
 @theme inline {
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
+  --color-well: var(--well);
   --color-sunken: var(--sunken);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
@@ -84,7 +87,7 @@
   }
 
   h1 {
-    @apply text-[2rem] leading-none font-black tracking-[-1px] text-balance;
+    @apply text-[2.5rem] leading-none font-normal tracking-[-1px] text-balance wrap-break-word;
   }
 
   h2 {
