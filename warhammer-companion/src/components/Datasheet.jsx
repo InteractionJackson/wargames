@@ -40,7 +40,7 @@ function Weapons({ heading, weapons, skill, onRule }) {
             <h3>{w.name.replace(/ - /g, ' – ')}</h3>
             {w.usedBy && <p className="mt-0.5 text-sm text-muted">{w.usedBy.join(', ')}</p>}
           </div>
-          <Numbers className="mt-2 py-2" values={[['R', w.range], ['A', w.A], [skill, w[skill]], ['S', w.S], ['AP', w.AP], ['D', w.D]]} />
+          <Numbers className="mt-2 py-2" values={[['R', w.range === 'Melee' ? '-' : w.range], ['A', w.A], [skill, w[skill]], ['S', w.S], ['AP', w.AP], ['D', w.D]]} />
           {w.keywords.length > 0 && <div className="mt-2"><Keywords items={w.keywords} onRule={onRule} /></div>}
         </div>
       ))}
